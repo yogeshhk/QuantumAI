@@ -19,6 +19,12 @@ The author's copy is in `LaTeX/refs/`. Its licence is CC BY-NC-ND 4.0.
   permission before reproducing its tables in a sold book or a paid workshop.
 
 ## Code projects
+- [ ] Its own session (author, 2026-12-25): small demonstrable projects such as SVM, nearest neighbours and a small
+  neural network. Proof-of-concept and academic scale: small data sets, about two qubits, local simulators only (Qiskit
+  or PennyLane), each beside a classical baseline, with READMEs.
+- [ ] In order, after those projects work (author, 2026-12-25): (1) include them, preferably with real-life uses on
+  academic data, in the Kindle book, as FrugalAI does with its projects; (2) add them to the deck; (3) a thorough
+  upgrade and correctness check of the whole book.
 Real project code needs Opus or the author's yes.
 - [ ] More AI, ML, deep learning, NLP and LLM projects, hard enough to stretch; implement some, list the rest.
 - [ ] Publish the book's companion code here (from `LaTeX/book/code/`); the book needs its public address.
