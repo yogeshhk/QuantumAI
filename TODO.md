@@ -6,7 +6,6 @@ Open actions only, in order. Rules: `CLAUDE.md`. Book and deck actions: `LaTeX/T
 - [ ] Back up `LaTeX/` to the mirror drive. It is gitignored, so this is its only second copy.
 
 ## Checks
-- [ ] Author verifies the README purpose lines: own upgrade and R&D first, niche corporate advisory later.
 - [ ] Author decides: a fresh build of either `environment.yml` gives the same conclusions but not the same tuned
   figures (PyPI NumPy and SciPy against conda-forge with MKL). Keep the README note, or pin MKL builds.
 
@@ -22,8 +21,6 @@ simulators only (Qiskit or PennyLane), each beside a classical baseline, with a 
   stopped before it finished. Remaining: run `python -m small_network benchmark` on the CPU (it had not finished after
   about 10 minutes), paste `results/summary.md` into its README, then update its status there, in `code/README.md` and
   in `README.md`.
-- [ ] Author reviews `code/kernel-svm/` and `code/nearest-neighbours/` (built, measured, tests pass). Their
-  `environment.yml` files, and the one above, are written but not built fresh.
 - [ ] Add the three projects to "Already built" in `docs/ideas.md` once the neural network is measured.
 - [ ] In order, after those projects work (author, 2026-12-25): (1) include them, preferably with real-life uses on
   academic data, in the Kindle book, as FrugalAI does with its projects; (2) add them to the deck; (3) a thorough
