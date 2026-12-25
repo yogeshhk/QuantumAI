@@ -4,8 +4,6 @@ Open actions only, in order. Rules: `CLAUDE.md`. Book and deck actions: `LaTeX/T
 
 ## Author: now
 - [ ] Back up `LaTeX/` to the mirror drive. It is gitignored, so this is its only second copy.
-- [ ] Run `git check-ignore LaTeX` (nothing under it may be pushed), then commit and push. Commit
-  `TeachingQuantumTech` too: the book folder has left it.
 
 ## Checks
 - [ ] Author verifies the README purpose lines: own upgrade and R&D first, niche corporate advisory later.
