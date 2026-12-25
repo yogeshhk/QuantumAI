@@ -1,0 +1,4 @@
+# Choices for this project. Change this file, not the code. Missing keys fall back to DEFAULTS in core.py.
+seed: 0
+qubits: 2
+shots: 1000

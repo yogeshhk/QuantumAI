@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Environments and editors
+.venv/
+.env
+.vscode/
+.idea/
+.claude/settings.local.json
+
+# The book and the workshop deck, their Notes and third-party references: private, local only (author, 2026-12-25)
+LaTeX/
+
+# Local scratch
+scratch/
+*.log
