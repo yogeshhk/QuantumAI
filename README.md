@@ -7,7 +7,9 @@ and what did not.
 
 ## Status
 
-New. The layout and scope are set; the first projects are not written yet. See [`TODO.md`](TODO.md).
+New. The first two projects run and are measured, both on simulated data and a noiseless simulator:
+[portfolio optimisation](code/portfolio-optimisation/) and [delivery routing](code/delivery-routing/). In both, simple
+classical methods beat the quantum approach. What is next is in [`TODO.md`](TODO.md).
 
 ## Scope
 

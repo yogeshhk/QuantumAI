@@ -1,0 +1,19 @@
+# Choices for this project. Change this file, not the code.
+stops: [3, 4, 5]                      # stops per round; the circuit needs stops x stops qubits
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] # one simulated area per seed
+side_km: 10.0                         # side of the square that holds the depot and the stops
+km_per_hour: 25.0
+traffic: 0.3                          # up to this share is added to each travel time, per direction
+
+layers: 3                             # QAOA depths 1 to this number
+restarts: 5                           # starting points per depth
+maxiter: 150                          # COBYLA steps per starting point
+shots: 64                             # samples of each tuned circuit
+max_circuit_qubits: 16                # above this, sample from the NumPy state and not from Aer
+max_penalty_stops: 4                  # the penalties-only form needs the full state, 2^25 numbers at 5 stops
+
+# The penalty factors (times the longest travel time) are chosen on these instances, not in the comparison above
+penalty_factors: [0.5, 1.0, 1.5, 2.0, 3.0, 5.0, 8.0]
+tuning_seeds: [100, 101, 102]
+tuning_stops: 4
+tuning_layers: 2

@@ -1,0 +1,43 @@
+method,factor,seed,p_optimal,penalty_ok
+"QAOA, position rule kept",0.5,100,0.0242498,True
+"QAOA, position rule kept",0.5,101,0.0288913,True
+"QAOA, position rule kept",0.5,102,0.00755571,False
+"QAOA, position rule kept",1,100,0.0311138,True
+"QAOA, position rule kept",1,101,0.0343998,True
+"QAOA, position rule kept",1,102,0.0222697,True
+"QAOA, position rule kept",1.5,100,0.0323678,True
+"QAOA, position rule kept",1.5,101,0.0346913,True
+"QAOA, position rule kept",1.5,102,0.0267315,True
+"QAOA, position rule kept",2,100,0.0325571,True
+"QAOA, position rule kept",2,101,0.0342927,True
+"QAOA, position rule kept",2,102,0.0285804,True
+"QAOA, position rule kept",3,100,0.0324948,True
+"QAOA, position rule kept",3,101,0.0337728,True
+"QAOA, position rule kept",3,102,0.0300673,True
+"QAOA, position rule kept",5,100,0.0322734,True
+"QAOA, position rule kept",5,101,0.0328543,True
+"QAOA, position rule kept",5,102,0.0309375,True
+"QAOA, position rule kept",8,100,0.0320559,True
+"QAOA, position rule kept",8,101,0.0324453,True
+"QAOA, position rule kept",8,102,0.0312216,True
+"QAOA, penalties only",0.5,100,0.00034665,False
+"QAOA, penalties only",0.5,101,0.000256727,False
+"QAOA, penalties only",0.5,102,0.00042608,False
+"QAOA, penalties only",1,100,0.000928922,True
+"QAOA, penalties only",1,101,0.000840376,True
+"QAOA, penalties only",1,102,0.00104147,True
+"QAOA, penalties only",1.5,100,0.00111652,True
+"QAOA, penalties only",1.5,101,0.00109173,True
+"QAOA, penalties only",1.5,102,0.00128721,True
+"QAOA, penalties only",2,100,0.00127944,True
+"QAOA, penalties only",2,101,0.00132067,True
+"QAOA, penalties only",2,102,0.00137979,True
+"QAOA, penalties only",3,100,0.00142924,True
+"QAOA, penalties only",3,101,0.00151353,True
+"QAOA, penalties only",3,102,0.00150791,True
+"QAOA, penalties only",5,100,0.0016232,True
+"QAOA, penalties only",5,101,0.00163479,True
+"QAOA, penalties only",5,102,0.00167768,True
+"QAOA, penalties only",8,100,0.00164133,True
+"QAOA, penalties only",8,101,0.00181005,True
+"QAOA, penalties only",8,102,0.00168602,True

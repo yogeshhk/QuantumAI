@@ -1,0 +1,17 @@
+# Choices for this project. Change this file, not the code.
+sizes: [[8, 3], [10, 4], [12, 5]]     # assets, assets to pick
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] # one simulated market per seed
+days: 504                             # simulated trading days behind each estimate
+risk_aversion: 3.0                    # weight of the variance against the mean return
+
+layers: 3                             # QAOA depths 1 to this number
+restarts: 5                           # starting points per depth
+maxiter: 150                          # COBYLA steps per starting point
+shots: 64                             # samples of each tuned circuit
+max_circuit_qubits: 16                # above this, sample from the NumPy state and not from Aer
+
+# The penalty factor is chosen on these instances, which are not in the comparison above
+penalty_factors: [0.1, 0.25, 0.5, 1.0, 2.0]
+tuning_seeds: [100, 101, 102, 103, 104]
+tuning_size: [10, 4]
+tuning_layers: 2

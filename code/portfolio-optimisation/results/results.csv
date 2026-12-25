@@ -1,0 +1,271 @@
+size,seed,method,layers,qubits,p_feasible,p_optimal,mean_gap,samples_99,found_optimum,evaluations,seconds,sampled_on,penalty_ok
+8 choose 3,0,Exact search,,,,,,,True,56,0.0001566,,
+8 choose 3,0,Local search,,,,,0,,True,36,0.0002885,,
+8 choose 3,0,Random allowed choice,,,1,0.0178571,0.458153,256,True,64,,,
+8 choose 3,0,"QAOA, constraint kept",1,8,1,0.0562084,0.229674,80,True,165,0.223242,aer,True
+8 choose 3,0,"QAOA, constraint kept",2,8,1,0.0721296,0.186745,62,True,1034,1.19908,aer,True
+8 choose 3,0,"QAOA, constraint kept",3,8,1,0.0705,0.167018,63,True,1946,2.20439,aer,True
+8 choose 3,0,"QAOA, penalty",1,8,0.541379,0.011657,0.436413,393,False,386,0.395913,aer,True
+8 choose 3,0,"QAOA, penalty",2,8,0.634264,0.0209718,0.383447,218,True,1176,1.36866,aer,True
+8 choose 3,0,"QAOA, penalty",3,8,0.684884,0.0242008,0.374385,188,True,2088,2.6401,aer,True
+8 choose 3,1,Exact search,,,,,,,True,56,0.0001334,,
+8 choose 3,1,Local search,,,,,0,,True,36,0.0002398,,
+8 choose 3,1,Random allowed choice,,,1,0.0178571,0.458722,256,True,64,,,
+8 choose 3,1,"QAOA, constraint kept",1,8,1,0.21314,0.221302,20,True,209,0.210412,aer,True
+8 choose 3,1,"QAOA, constraint kept",2,8,1,0.281649,0.192818,14,True,1081,1.13697,aer,True
+8 choose 3,1,"QAOA, constraint kept",3,8,1,0.294253,0.174046,14,True,1993,2.14138,aer,True
+8 choose 3,1,"QAOA, penalty",1,8,0.554549,0.0127181,0.431438,360,False,346,0.349063,aer,True
+8 choose 3,1,"QAOA, penalty",2,8,0.577942,0.0226805,0.367765,201,True,1135,1.28275,aer,True
+8 choose 3,1,"QAOA, penalty",3,8,0.577568,0.0310207,0.325587,147,True,2047,2.5341,aer,True
+8 choose 3,2,Exact search,,,,,,,True,56,0.000118,,
+8 choose 3,2,Local search,,,,,0,,True,36,0.0002268,,
+8 choose 3,2,Random allowed choice,,,1,0.0178571,0.539016,256,False,64,,,
+8 choose 3,2,"QAOA, constraint kept",1,8,1,0.0460382,0.355432,98,True,256,0.25209,aer,True
+8 choose 3,2,"QAOA, constraint kept",2,8,1,0.0841972,0.286442,53,True,1047,1.03577,aer,True
+8 choose 3,2,"QAOA, constraint kept",3,8,1,0.234653,0.253935,18,True,1959,2.12663,aer,True
+8 choose 3,2,"QAOA, penalty",1,8,0.554115,0.0121415,0.517166,377,False,374,0.369762,aer,True
+8 choose 3,2,"QAOA, penalty",2,8,0.614789,0.0147966,0.507078,309,True,1163,1.34906,aer,True
+8 choose 3,2,"QAOA, penalty",3,8,0.705763,0.0297001,0.448542,153,True,2075,2.66318,aer,True
+8 choose 3,3,Exact search,,,,,,,True,56,0.0001472,,
+8 choose 3,3,Local search,,,,,0,,True,36,0.0002615,,
+8 choose 3,3,Random allowed choice,,,1,0.0178571,0.502397,256,True,64,,,
+8 choose 3,3,"QAOA, constraint kept",1,8,1,0.0391947,0.318673,116,True,304,0.294669,aer,True
+8 choose 3,3,"QAOA, constraint kept",2,8,1,0.0737518,0.245882,61,True,1216,1.26868,aer,True
+8 choose 3,3,"QAOA, constraint kept",3,8,1,0.169707,0.19044,25,True,2128,2.26311,aer,True
+8 choose 3,3,"QAOA, penalty",1,8,0.548785,0.0129505,0.47071,354,False,434,0.490267,aer,True
+8 choose 3,3,"QAOA, penalty",2,8,0.545721,0.0232099,0.398058,197,True,1223,1.44714,aer,True
+8 choose 3,3,"QAOA, penalty",3,8,0.585743,0.0301354,0.372413,151,True,2135,2.73568,aer,True
+8 choose 3,4,Exact search,,,,,,,True,56,0.000142,,
+8 choose 3,4,Local search,,,,,0,,True,36,0.0002278,,
+8 choose 3,4,Random allowed choice,,,1,0.0178571,0.503621,256,True,64,,,
+8 choose 3,4,"QAOA, constraint kept",1,8,1,0.112793,0.243774,39,True,202,0.196169,aer,True
+8 choose 3,4,"QAOA, constraint kept",2,8,1,0.228826,0.206208,18,True,1105,1.20036,aer,True
+8 choose 3,4,"QAOA, constraint kept",3,8,1,0.269217,0.156145,15,True,2017,2.30779,aer,True
+8 choose 3,4,"QAOA, penalty",1,8,0.547214,0.0143535,0.464318,319,True,476,0.483433,aer,True
+8 choose 3,4,"QAOA, penalty",2,8,0.540418,0.0331607,0.360468,137,False,1265,1.48392,aer,True
+8 choose 3,4,"QAOA, penalty",3,8,0.585237,0.0491269,0.317203,92,True,2177,2.77605,aer,True
+8 choose 3,5,Exact search,,,,,,,True,56,0.0001407,,
+8 choose 3,5,Local search,,,,,0,,True,36,0.0002466,,
+8 choose 3,5,Random allowed choice,,,1,0.0178571,0.391786,256,False,64,,,
+8 choose 3,5,"QAOA, constraint kept",1,8,1,0.06433,0.208399,70,True,197,0.204219,aer,True
+8 choose 3,5,"QAOA, constraint kept",2,8,1,0.0343617,0.154945,132,True,901,1.11551,aer,True
+8 choose 3,5,"QAOA, constraint kept",3,8,1,0.0445157,0.137189,102,True,1813,2.19917,aer,True
+8 choose 3,5,"QAOA, penalty",1,8,0.554535,0.0120003,0.360864,382,False,449,0.453019,aer,True
+8 choose 3,5,"QAOA, penalty",2,8,0.62772,0.0163792,0.334596,279,True,1361,1.58663,aer,True
+8 choose 3,5,"QAOA, penalty",3,8,0.65919,0.0258054,0.268934,177,True,2273,2.85268,aer,True
+8 choose 3,6,Exact search,,,,,,,True,56,0.0001441,,
+8 choose 3,6,Local search,,,,,0,,True,36,0.0002492,,
+8 choose 3,6,Random allowed choice,,,1,0.0178571,0.488591,256,True,64,,,
+8 choose 3,6,"QAOA, constraint kept",1,8,1,0.070589,0.230861,63,True,185,0.180453,aer,True
+8 choose 3,6,"QAOA, constraint kept",2,8,1,0.147346,0.180357,29,True,985,0.970716,aer,True
+8 choose 3,6,"QAOA, constraint kept",3,8,1,0.204467,0.15178,21,True,1897,2.06665,aer,True
+8 choose 3,6,"QAOA, penalty",1,8,0.549272,0.0131142,0.453196,349,True,385,0.388273,aer,True
+8 choose 3,6,"QAOA, penalty",2,8,0.550593,0.0228743,0.375034,200,True,1297,1.46498,aer,True
+8 choose 3,6,"QAOA, penalty",3,8,0.592837,0.0309649,0.339863,147,True,2209,2.76407,aer,True
+8 choose 3,7,Exact search,,,,,,,True,56,0.000135,,
+8 choose 3,7,Local search,,,,,0,,True,36,0.0002532,,
+8 choose 3,7,Random allowed choice,,,1,0.0178571,0.512505,256,True,64,,,
+8 choose 3,7,"QAOA, constraint kept",1,8,1,0.0635086,0.210264,71,True,198,0.20213,aer,True
+8 choose 3,7,"QAOA, constraint kept",2,8,1,0.056715,0.187617,79,True,1110,1.11082,aer,True
+8 choose 3,7,"QAOA, constraint kept",3,8,1,0.0431062,0.18153,105,True,2022,2.15723,aer,True
+8 choose 3,7,"QAOA, penalty",1,8,0.545286,0.013314,0.461604,344,False,381,0.386224,aer,True
+8 choose 3,7,"QAOA, penalty",2,8,0.527522,0.0233034,0.348395,196,True,1172,1.33607,aer,True
+8 choose 3,7,"QAOA, penalty",3,8,0.517521,0.0285551,0.299221,159,True,2084,2.64996,aer,True
+8 choose 3,8,Exact search,,,,,,,True,56,0.0001393,,
+8 choose 3,8,Local search,,,,,0,,True,36,0.0002544,,
+8 choose 3,8,Random allowed choice,,,1,0.0178571,0.487253,256,False,64,,,
+8 choose 3,8,"QAOA, constraint kept",1,8,1,0.12502,0.202629,35,True,214,0.211903,aer,True
+8 choose 3,8,"QAOA, constraint kept",2,8,1,0.138265,0.143684,31,True,994,1.00854,aer,True
+8 choose 3,8,"QAOA, constraint kept",3,8,1,0.164344,0.0969433,26,True,1906,2.11805,aer,True
+8 choose 3,8,"QAOA, penalty",1,8,0.555594,0.0138646,0.443526,330,True,422,0.503493,aer,True
+8 choose 3,8,"QAOA, penalty",2,8,0.578679,0.029136,0.336378,156,True,1211,1.44797,aer,True
+8 choose 3,8,"QAOA, penalty",3,8,0.61514,0.0398263,0.294864,114,True,2123,2.67872,aer,True
+8 choose 3,9,Exact search,,,,,,,True,56,0.0001257,,
+8 choose 3,9,Local search,,,,,8.751e-17,,True,36,0.000245,,
+8 choose 3,9,Random allowed choice,,,1,0.0178571,0.485025,256,False,64,,,
+8 choose 3,9,"QAOA, constraint kept",1,8,1,0.0459966,0.222601,98,True,204,0.199291,aer,True
+8 choose 3,9,"QAOA, constraint kept",2,8,1,0.0523538,0.208448,86,True,1116,1.14557,aer,True
+8 choose 3,9,"QAOA, constraint kept",3,8,1,0.0282826,0.181555,161,True,2028,2.15091,aer,True
+8 choose 3,9,"QAOA, penalty",1,8,0.548962,0.0129138,0.449426,355,True,402,0.407072,aer,True
+8 choose 3,9,"QAOA, penalty",2,8,0.550008,0.0171186,0.408492,267,False,1191,1.55144,aer,True
+8 choose 3,9,"QAOA, penalty",3,8,0.590857,0.0251655,0.359508,181,True,2103,2.83296,aer,True
+10 choose 4,0,Exact search,,,,,,,True,210,0.0002885,,
+10 choose 4,0,Local search,,,,,0,,True,58,0.0003221,,
+10 choose 4,0,Random allowed choice,,,1,0.0047619,0.497632,965,False,64,,,
+10 choose 4,0,"QAOA, constraint kept",1,10,1,0.017867,0.340135,256,True,202,0.208222,aer,True
+10 choose 4,0,"QAOA, constraint kept",2,10,1,0.00129545,0.290615,3553,False,869,0.915938,aer,True
+10 choose 4,0,"QAOA, constraint kept",3,10,1,0.061724,0.239319,73,True,1781,2.0167,aer,True
+10 choose 4,0,"QAOA, penalty",1,10,0.522621,0.00344295,0.47022,1336,False,458,0.580687,aer,True
+10 choose 4,0,"QAOA, penalty",2,10,0.485687,0.00593481,0.407329,774,False,1247,1.94159,aer,True
+10 choose 4,0,"QAOA, penalty",3,10,0.497241,0.00733136,0.386962,626,False,2159,4.15171,aer,True
+10 choose 4,1,Exact search,,,,,,,True,210,0.0003159,,
+10 choose 4,1,Local search,,,,,0,,True,58,0.0003445,,
+10 choose 4,1,Random allowed choice,,,1,0.0047619,0.531881,965,False,64,,,
+10 choose 4,1,"QAOA, constraint kept",1,10,1,0.0345864,0.320304,131,True,219,0.240773,aer,True
+10 choose 4,1,"QAOA, constraint kept",2,10,1,0.0739936,0.277309,60,True,1131,1.35405,aer,True
+10 choose 4,1,"QAOA, constraint kept",3,10,1,0.0934846,0.250017,47,True,2043,2.38854,aer,True
+10 choose 4,1,"QAOA, penalty",1,10,0.513233,0.00347957,0.493733,1322,False,583,0.723974,aer,True
+10 choose 4,1,"QAOA, penalty",2,10,0.473485,0.00606264,0.41851,758,False,1374,2.11412,aer,True
+10 choose 4,1,"QAOA, penalty",3,10,0.448192,0.00827188,0.371767,555,False,2286,4.13194,aer,True
+10 choose 4,2,Exact search,,,,,,,True,210,0.000306,,
+10 choose 4,2,Local search,,,,,0,,True,58,0.0003227,,
+10 choose 4,2,Random allowed choice,,,1,0.0047619,0.499297,965,False,64,,,
+10 choose 4,2,"QAOA, constraint kept",1,10,1,0.0408362,0.279227,111,True,236,0.2395,aer,True
+10 choose 4,2,"QAOA, constraint kept",2,10,1,0.0801156,0.202683,56,True,944,0.999998,aer,True
+10 choose 4,2,"QAOA, constraint kept",3,10,1,0.0892706,0.179212,50,True,1856,2.05163,aer,True
+10 choose 4,2,"QAOA, penalty",1,10,0.529587,0.00312411,0.482531,1472,False,560,0.767945,aer,True
+10 choose 4,2,"QAOA, penalty",2,10,0.62348,0.00426021,0.471755,1079,False,1349,2.10004,aer,True
+10 choose 4,2,"QAOA, penalty",3,10,0.64308,0.00696862,0.435453,659,False,2261,4.13816,aer,True
+10 choose 4,3,Exact search,,,,,,,True,210,0.0002961,,
+10 choose 4,3,Local search,,,,,0,,True,58,0.000306,,
+10 choose 4,3,Random allowed choice,,,1,0.0047619,0.426748,965,True,64,,,
+10 choose 4,3,"QAOA, constraint kept",1,10,1,0.0275123,0.206906,166,True,181,0.190285,aer,True
+10 choose 4,3,"QAOA, constraint kept",2,10,1,0.0218695,0.166804,209,False,983,1.0405,aer,True
+10 choose 4,3,"QAOA, constraint kept",3,10,1,0.0220975,0.138762,207,True,1780,1.99943,aer,True
+10 choose 4,3,"QAOA, penalty",1,10,0.526468,0.00316431,0.398213,1454,True,508,0.646955,aer,True
+10 choose 4,3,"QAOA, penalty",2,10,0.495798,0.00496417,0.328795,926,False,1299,2.10697,aer,True
+10 choose 4,3,"QAOA, penalty",3,10,0.546439,0.00738494,0.280595,622,False,2211,4.20027,aer,True
+10 choose 4,4,Exact search,,,,,,,True,210,0.0002544,,
+10 choose 4,4,Local search,,,,,0,,True,58,0.0002989,,
+10 choose 4,4,Random allowed choice,,,1,0.0047619,0.476879,965,True,64,,,
+10 choose 4,4,"QAOA, constraint kept",1,10,1,0.0164493,0.315058,278,True,320,0.322909,aer,True
+10 choose 4,4,"QAOA, constraint kept",2,10,1,0.0201644,0.277427,227,True,1129,1.15979,aer,True
+10 choose 4,4,"QAOA, constraint kept",3,10,1,0.00612836,0.252292,750,False,2041,2.2506,aer,True
+10 choose 4,4,"QAOA, penalty",1,10,0.517026,0.00306116,0.457185,1503,False,498,0.617913,aer,True
+10 choose 4,4,"QAOA, penalty",2,10,0.576834,0.00523092,0.41204,879,False,1287,2.24899,aer,True
+10 choose 4,4,"QAOA, penalty",3,10,0.639881,0.00581129,0.412203,791,False,2199,4.20022,aer,True
+10 choose 4,5,Exact search,,,,,,,True,210,0.0002793,,
+10 choose 4,5,Local search,,,,,0,,True,58,0.0002975,,
+10 choose 4,5,Random allowed choice,,,1,0.0047619,0.535273,965,True,64,,,
+10 choose 4,5,"QAOA, constraint kept",1,10,1,0.0197369,0.382781,232,False,284,0.290654,aer,True
+10 choose 4,5,"QAOA, constraint kept",2,10,1,0.0291433,0.309391,156,True,1196,1.29993,aer,True
+10 choose 4,5,"QAOA, constraint kept",3,10,1,0.022848,0.27335,200,True,2108,2.35396,aer,True
+10 choose 4,5,"QAOA, penalty",1,10,0.459814,0.00258316,0.522146,1781,False,524,0.722985,aer,True
+10 choose 4,5,"QAOA, penalty",2,10,0.516775,0.00309474,0.516918,1486,True,1313,2.14368,aer,True
+10 choose 4,5,"QAOA, penalty",3,10,0.566672,0.004695,0.490305,979,True,2225,4.16003,aer,True
+10 choose 4,6,Exact search,,,,,,,True,210,0.0002647,,
+10 choose 4,6,Local search,,,,,0,,True,58,0.0003257,,
+10 choose 4,6,Random allowed choice,,,1,0.0047619,0.448,965,False,64,,,
+10 choose 4,6,"QAOA, constraint kept",1,10,1,0.047885,0.22644,94,True,217,0.222715,aer,True
+10 choose 4,6,"QAOA, constraint kept",2,10,1,0.102186,0.159547,43,True,1129,1.1761,aer,True
+10 choose 4,6,"QAOA, constraint kept",3,10,1,0.143952,0.129393,30,True,2041,2.29234,aer,True
+10 choose 4,6,"QAOA, penalty",1,10,0.524646,0.002993,0.429739,1537,False,546,0.732715,aer,True
+10 choose 4,6,"QAOA, penalty",2,10,0.597661,0.00538629,0.388019,853,False,1458,2.27646,aer,True
+10 choose 4,6,"QAOA, penalty",3,10,0.671154,0.00447208,0.415267,1028,True,2370,4.2787,aer,True
+10 choose 4,7,Exact search,,,,,,,True,210,0.0002579,,
+10 choose 4,7,Local search,,,,,0,,True,58,0.0003143,,
+10 choose 4,7,Random allowed choice,,,1,0.0047619,0.508782,965,False,64,,,
+10 choose 4,7,"QAOA, constraint kept",1,10,1,0.013225,0.31989,346,False,220,0.290113,aer,True
+10 choose 4,7,"QAOA, constraint kept",2,10,1,0.0255882,0.274137,178,True,1132,1.23576,aer,True
+10 choose 4,7,"QAOA, constraint kept",3,10,1,0.0476544,0.240991,95,True,2044,2.30328,aer,True
+10 choose 4,7,"QAOA, penalty",1,10,0.506521,0.00329585,0.47685,1395,False,466,0.589186,aer,True
+10 choose 4,7,"QAOA, penalty",2,10,0.453417,0.0056207,0.411762,818,False,1255,1.9311,aer,True
+10 choose 4,7,"QAOA, penalty",3,10,0.455113,0.00746718,0.378561,615,False,2167,3.9876,aer,True
+10 choose 4,8,Exact search,,,,,,,True,210,0.0002668,,
+10 choose 4,8,Local search,,,,,0,,True,58,0.0003096,,
+10 choose 4,8,Random allowed choice,,,1,0.0047619,0.484342,965,False,64,,,
+10 choose 4,8,"QAOA, constraint kept",1,10,1,0.0393731,0.284626,115,True,214,0.272726,aer,True
+10 choose 4,8,"QAOA, constraint kept",2,10,1,0.0561784,0.252442,80,True,1126,1.27494,aer,True
+10 choose 4,8,"QAOA, constraint kept",3,10,1,0.149036,0.203393,29,True,2038,2.33459,aer,True
+10 choose 4,8,"QAOA, penalty",1,10,0.533261,0.00380755,0.449445,1208,False,402,0.526041,aer,True
+10 choose 4,8,"QAOA, penalty",2,10,0.52,0.0112391,0.344993,408,True,1191,2.44207,aer,True
+10 choose 4,8,"QAOA, penalty",3,10,0.545301,0.0143206,0.321546,320,False,2103,4.80896,aer,True
+10 choose 4,9,Exact search,,,,,,,True,210,0.0002724,,
+10 choose 4,9,Local search,,,,,0,,True,58,0.0002913,,
+10 choose 4,9,Random allowed choice,,,1,0.0047619,0.47223,965,True,64,,,
+10 choose 4,9,"QAOA, constraint kept",1,10,1,0.0347736,0.235318,131,True,212,0.212372,aer,True
+10 choose 4,9,"QAOA, constraint kept",2,10,1,0.0502512,0.185599,90,True,1106,1.12966,aer,True
+10 choose 4,9,"QAOA, constraint kept",3,10,1,0.064607,0.15858,69,True,2018,2.28642,aer,True
+10 choose 4,9,"QAOA, penalty",1,10,0.536984,0.00322012,0.448877,1428,False,597,0.753902,aer,True
+10 choose 4,9,"QAOA, penalty",2,10,0.580426,0.00597842,0.388187,768,False,1509,2.31699,aer,True
+10 choose 4,9,"QAOA, penalty",3,10,0.673551,0.00912605,0.360401,503,True,2421,4.23449,aer,True
+12 choose 5,0,Exact search,,,,,,,True,792,0.000959,,
+12 choose 5,0,Local search,,,,,1.80419e-16,,True,85,0.0004133,,
+12 choose 5,0,Random allowed choice,,,1,0.00126263,0.446777,3645,False,64,,,
+12 choose 5,0,"QAOA, constraint kept",1,12,1,0.0262606,0.17294,174,True,229,0.232734,aer,True
+12 choose 5,0,"QAOA, constraint kept",2,12,1,0.026047,0.146279,175,True,1141,1.27516,aer,True
+12 choose 5,0,"QAOA, constraint kept",3,12,1,0.034619,0.13513,131,True,2053,2.44498,aer,True
+12 choose 5,0,"QAOA, penalty",1,12,0.52418,0.000859453,0.42802,5356,False,674,1.2146,aer,True
+12 choose 5,0,"QAOA, penalty",2,12,0.556369,0.00167788,0.380656,2743,True,1464,3.86217,aer,True
+12 choose 5,0,"QAOA, penalty",3,12,0.691095,0.00311935,0.352882,1475,True,2376,7.69582,aer,True
+12 choose 5,1,Exact search,,,,,,,True,792,0.0009096,,
+12 choose 5,1,Local search,,,,,5.54009e-17,,True,85,0.0003935,,
+12 choose 5,1,Random allowed choice,,,1,0.00126263,0.496977,3645,False,64,,,
+12 choose 5,1,"QAOA, constraint kept",1,12,1,0.0111675,0.28868,411,False,293,0.33762,aer,True
+12 choose 5,1,"QAOA, constraint kept",2,12,1,0.0228758,0.244705,200,False,1176,1.32046,aer,True
+12 choose 5,1,"QAOA, constraint kept",3,12,1,0.030186,0.220126,151,False,2088,2.52357,aer,True
+12 choose 5,1,"QAOA, penalty",1,12,0.488172,0.000944047,0.467953,4876,False,653,1.1626,aer,True
+12 choose 5,1,"QAOA, penalty",2,12,0.412294,0.0023146,0.395365,1988,False,1565,4.21955,aer,True
+12 choose 5,1,"QAOA, penalty",3,12,0.387095,0.00337346,0.359444,1363,False,2477,8.08486,aer,True
+12 choose 5,2,Exact search,,,,,,,True,792,0.0007933,,
+12 choose 5,2,Local search,,,,,0,,True,85,0.0003996,,
+12 choose 5,2,Random allowed choice,,,1,0.00126263,0.452647,3645,False,64,,,
+12 choose 5,2,"QAOA, constraint kept",1,12,1,0.00848317,0.217986,541,False,254,0.257955,aer,True
+12 choose 5,2,"QAOA, constraint kept",2,12,1,0.0123478,0.180151,371,True,1166,1.30552,aer,True
+12 choose 5,2,"QAOA, constraint kept",3,12,1,0.0162216,0.162245,282,True,2078,2.46348,aer,True
+12 choose 5,2,"QAOA, penalty",1,12,0.525839,0.000863483,0.430883,5331,False,641,1.10437,aer,True
+12 choose 5,2,"QAOA, penalty",2,12,0.586528,0.00109124,0.420516,4218,False,1553,4.16355,aer,True
+12 choose 5,2,"QAOA, penalty",3,12,0.617241,0.00210893,0.370574,2182,False,2465,7.97826,aer,True
+12 choose 5,3,Exact search,,,,,,,True,792,0.0008447,,
+12 choose 5,3,Local search,,,,,0,,True,85,0.0003892,,
+12 choose 5,3,Random allowed choice,,,1,0.00126263,0.511991,3645,False,64,,,
+12 choose 5,3,"QAOA, constraint kept",1,12,1,0.023214,0.247039,197,True,222,0.206979,aer,True
+12 choose 5,3,"QAOA, constraint kept",2,12,1,0.021066,0.187386,217,True,1134,1.26056,aer,True
+12 choose 5,3,"QAOA, constraint kept",3,12,1,0.0252188,0.168294,181,True,2046,2.45701,aer,True
+12 choose 5,3,"QAOA, penalty",1,12,0.492029,0.000739977,0.500066,6222,False,710,1.25816,aer,True
+12 choose 5,3,"QAOA, penalty",2,12,0.625182,0.00154494,0.466241,2979,False,1500,3.92209,aer,True
+12 choose 5,3,"QAOA, penalty",3,12,0.596252,0.00144346,0.466448,3189,False,2412,7.80411,aer,True
+12 choose 5,4,Exact search,,,,,,,True,792,0.0008717,,
+12 choose 5,4,Local search,,,,,0,,True,85,0.0003969,,
+12 choose 5,4,Random allowed choice,,,1,0.00126263,0.454093,3645,False,64,,,
+12 choose 5,4,"QAOA, constraint kept",1,12,1,0.00868683,0.272093,528,False,208,0.219723,aer,True
+12 choose 5,4,"QAOA, constraint kept",2,12,1,0.0111492,0.223431,411,False,1120,1.26826,aer,True
+12 choose 5,4,"QAOA, constraint kept",3,12,1,0.0035098,0.179999,1310,False,2032,2.45269,aer,True
+12 choose 5,4,"QAOA, penalty",1,12,0.509785,0.000789804,0.435411,5829,False,657,1.16286,aer,True
+12 choose 5,4,"QAOA, penalty",2,12,0.477558,0.00111203,0.39811,4139,False,1454,3.81303,aer,True
+12 choose 5,4,"QAOA, penalty",3,12,0.496108,0.00129257,0.386773,3561,False,2366,7.69883,aer,True
+12 choose 5,5,Exact search,,,,,,,True,792,0.001069,,
+12 choose 5,5,Local search,,,,,0,,True,85,0.0003725,,
+12 choose 5,5,Random allowed choice,,,1,0.00126263,0.505243,3645,False,64,,,
+12 choose 5,5,"QAOA, constraint kept",1,12,1,0.0131755,0.291766,348,False,258,0.252547,aer,True
+12 choose 5,5,"QAOA, constraint kept",2,12,1,0.0110783,0.23716,414,True,1104,1.21175,aer,True
+12 choose 5,5,"QAOA, constraint kept",3,12,1,0.0128562,0.168768,356,False,2016,2.37264,aer,True
+12 choose 5,5,"QAOA, penalty",1,12,0.473042,0.000782561,0.479593,5883,False,648,1.14825,aer,False
+12 choose 5,5,"QAOA, penalty",2,12,0.466136,0.000877473,0.466597,5246,False,1437,3.80723,aer,False
+12 choose 5,5,"QAOA, penalty",3,12,0.393394,0.00119233,0.416367,3861,False,2349,7.63643,aer,False
+12 choose 5,6,Exact search,,,,,,,True,792,0.0008021,,
+12 choose 5,6,Local search,,,,,2.15792e-16,,True,85,0.000382,,
+12 choose 5,6,Random allowed choice,,,1,0.00126263,0.44507,3645,False,64,,,
+12 choose 5,6,"QAOA, constraint kept",1,12,1,0.000541359,0.288934,8505,False,364,0.356702,aer,True
+12 choose 5,6,"QAOA, constraint kept",2,12,1,1.64989e-05,0.247862,279118,False,1276,1.38274,aer,True
+12 choose 5,6,"QAOA, constraint kept",3,12,1,0.000274805,0.201871,16756,False,2188,2.60014,aer,True
+12 choose 5,6,"QAOA, penalty",1,12,0.524289,0.000891187,0.422286,5166,False,667,1.59314,aer,True
+12 choose 5,6,"QAOA, penalty",2,12,0.517633,0.00164685,0.3711,2795,False,1456,4.27064,aer,True
+12 choose 5,6,"QAOA, penalty",3,12,0.507772,0.00377198,0.296589,1219,False,2368,8.12805,aer,True
+12 choose 5,7,Exact search,,,,,,,True,792,0.0008434,,
+12 choose 5,7,Local search,,,,,0,,True,85,0.000414,,
+12 choose 5,7,Random allowed choice,,,1,0.00126263,0.481285,3645,False,64,,,
+12 choose 5,7,"QAOA, constraint kept",1,12,1,0.0196907,0.211339,232,True,227,0.228417,aer,True
+12 choose 5,7,"QAOA, constraint kept",2,12,1,0.0343841,0.19486,132,True,1139,1.24755,aer,True
+12 choose 5,7,"QAOA, constraint kept",3,12,1,0.0439635,0.167502,103,True,2051,2.40771,aer,True
+12 choose 5,7,"QAOA, penalty",1,12,0.518465,0.000955996,0.455423,4815,False,658,1.18225,aer,True
+12 choose 5,7,"QAOA, penalty",2,12,0.487612,0.0026027,0.376097,1768,False,1452,3.22463,aer,True
+12 choose 5,7,"QAOA, penalty",3,12,0.546085,0.00290562,0.375474,1583,True,2364,6.28935,aer,True
+12 choose 5,8,Exact search,,,,,,,True,792,0.0008527,,
+12 choose 5,8,Local search,,,,,0,,True,85,0.0004092,,
+12 choose 5,8,Random allowed choice,,,1,0.00126263,0.537029,3645,True,64,,,
+12 choose 5,8,"QAOA, constraint kept",1,12,1,0.0304303,0.287993,150,True,174,0.177028,aer,True
+12 choose 5,8,"QAOA, constraint kept",2,12,1,0.0465132,0.250311,97,True,1086,1.20701,aer,True
+12 choose 5,8,"QAOA, constraint kept",3,12,1,0.10543,0.212338,42,True,1998,2.4254,aer,True
+12 choose 5,8,"QAOA, penalty",1,12,0.520529,0.000988688,0.499029,4656,False,623,1.07657,aer,True
+12 choose 5,8,"QAOA, penalty",2,12,0.494489,0.0024019,0.40427,1916,True,1415,3.67579,aer,True
+12 choose 5,8,"QAOA, penalty",3,12,0.500319,0.00338116,0.368884,1360,False,2327,7.46834,aer,True
+12 choose 5,9,Exact search,,,,,,,True,792,0.0007947,,
+12 choose 5,9,Local search,,,,,0,,True,85,0.0003809,,
+12 choose 5,9,Random allowed choice,,,1,0.00126263,0.500925,3645,False,64,,,
+12 choose 5,9,"QAOA, constraint kept",1,12,1,0.0755661,0.233097,59,True,221,0.234827,aer,True
+12 choose 5,9,"QAOA, constraint kept",2,12,1,0.195648,0.193308,22,True,1133,1.16088,aer,True
+12 choose 5,9,"QAOA, constraint kept",3,12,1,0.226054,0.178024,18,True,2045,2.28771,aer,True
+12 choose 5,9,"QAOA, penalty",1,12,0.524877,0.000974176,0.476832,4725,False,582,1.40827,aer,True
+12 choose 5,9,"QAOA, penalty",2,12,0.544193,0.00247701,0.416802,1857,False,1494,4.40821,aer,True
+12 choose 5,9,"QAOA, penalty",3,12,0.477062,0.00680431,0.329201,675,True,2406,7.94625,aer,True

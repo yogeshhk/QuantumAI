@@ -13,7 +13,5 @@ The author's copy is in `LaTeX/refs/`. Its licence is CC BY-NC-ND 4.0.
 
 ## Code projects
 Real project code needs Opus or the author's yes.
-- [ ] Portfolio optimisation (simulated).
-- [ ] Logistics (simulated).
 - [ ] More AI, ML, deep learning, NLP and LLM projects, hard enough to stretch; implement some, list the rest.
 - [ ] Publish the book's companion code here (from `LaTeX/book/code/`); the book needs its public address.

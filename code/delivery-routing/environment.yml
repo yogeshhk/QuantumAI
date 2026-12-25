@@ -1,0 +1,13 @@
+# The versions behind the published results. This file has not been used to build a fresh environment yet.
+name: quantumai-routing
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pyyaml
+  - pip
+  - pip:
+      - numpy==2.4.6
+      - scipy==1.17.1
+      - qiskit==2.5.1
+      - qiskit-aer==0.17.2

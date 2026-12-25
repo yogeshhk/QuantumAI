@@ -1,0 +1,16 @@
+size,method,layers,qubits,two_qubit_gates,depth
+3,"QAOA, position rule kept",1,9,84,77
+3,"QAOA, position rule kept",2,9,144,129
+3,"QAOA, position rule kept",3,9,204,181
+3,"QAOA, penalties only",1,9,60,53
+3,"QAOA, penalties only",2,9,120,85
+3,"QAOA, penalties only",3,9,180,117
+4,"QAOA, position rule kept",1,16,200,118
+4,"QAOA, position rule kept",2,16,352,187
+4,"QAOA, position rule kept",3,16,504,256
+4,"QAOA, penalties only",1,16,168,95
+4,"QAOA, penalties only",2,16,336,139
+4,"QAOA, penalties only",3,16,504,192
+5,"QAOA, position rule kept",1,25,390,165
+5,"QAOA, position rule kept",2,25,700,251
+5,"QAOA, position rule kept",3,25,1010,337

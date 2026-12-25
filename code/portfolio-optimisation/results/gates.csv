@@ -1,0 +1,19 @@
+size,method,layers,qubits,two_qubit_gates,depth
+8 choose 3,"QAOA, constraint kept",1,8,208,467
+8 choose 3,"QAOA, constraint kept",2,8,280,559
+8 choose 3,"QAOA, constraint kept",3,8,352,651
+8 choose 3,"QAOA, penalty",1,8,56,47
+8 choose 3,"QAOA, penalty",2,8,112,76
+8 choose 3,"QAOA, penalty",3,8,168,105
+10 choose 4,"QAOA, constraint kept",1,10,354,725
+10 choose 4,"QAOA, constraint kept",2,10,464,839
+10 choose 4,"QAOA, constraint kept",3,10,574,953
+10 choose 4,"QAOA, penalty",1,10,90,59
+10 choose 4,"QAOA, penalty",2,10,180,94
+10 choose 4,"QAOA, penalty",3,10,270,129
+12 choose 5,"QAOA, constraint kept",1,12,538,911
+12 choose 5,"QAOA, constraint kept",2,12,694,1047
+12 choose 5,"QAOA, constraint kept",3,12,850,1183
+12 choose 5,"QAOA, penalty",1,12,132,71
+12 choose 5,"QAOA, penalty",2,12,264,112
+12 choose 5,"QAOA, penalty",3,12,396,153

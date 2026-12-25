@@ -58,6 +58,7 @@ first. Health ideas are learning exercises, not diagnostic tools.
 | Image classification using projected quantum kernel features as network input | J. et al. (2022), [doi:10.1109/icscds53736.2022.9760943](https://doi.org/10.1109/icscds53736.2022.9760943) |
 | Small quantum convolutional network: normal against pneumonia images | Khatoniar et al. (2024), [doi:10.1109/tqcebt59414.2024.10545121](https://doi.org/10.1109/tqcebt59414.2024.10545121) |
 
-## Already on the list
+## Already built
 
-Simulated portfolio optimisation and simulated logistics come from our own plan, not from the survey.
+Simulated [portfolio optimisation](../code/portfolio-optimisation/) and simulated
+[delivery routing](../code/delivery-routing/) come from our own plan, not from the survey.
