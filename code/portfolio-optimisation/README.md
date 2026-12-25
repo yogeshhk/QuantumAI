@@ -35,8 +35,19 @@ conda run -n quantum python -m portfolio benchmark
 conda run -n quantum python -m unittest discover -s tests -v
 ```
 
-The benchmark took about 5 minutes on a 12-thread laptop with another job running. `environment.yml` lists the
-packages.
+The benchmark took about 5 minutes on a 12-thread laptop with another job running.
+
+`quantum` is the author's environment. On a fresh machine, create one from this folder and use its name in place of
+`quantum` above:
+
+```
+conda env create -f environment.yml
+conda run -n quantumai-portfolio python -m portfolio demo
+```
+
+A rebuilt environment gets the same conclusions, but the tuned figures (evaluations, and some last digits
+and counts) can differ from the table below. The published run used NumPy and SciPy from conda-forge with MKL;
+this file installs the PyPI builds, and the optimiser's path depends on those libraries.
 
 ## The two quantum variants
 One qubit per asset; 1 means chosen.

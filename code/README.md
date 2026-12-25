@@ -14,7 +14,8 @@ In both, the classical methods win. The project READMEs give the measured tables
 Copy [`_template/`](_template/) to `code/<short-name>/` and follow its README.
 
 ## Environment
-Python, run through conda in the environment `quantum`. A project README lists any package it needs beyond that.
+Python, run through conda. The commands name the author's environment, `quantum`. On a fresh machine each project has an
+`environment.yml`; its README says how to use it.
 
 ## Tests
 Run from the project folder, so that each project stays independent:

@@ -5,6 +5,9 @@
 This is a learning and research repository: build something difficult, measure it honestly, and write down what worked
 and what did not.
 
+It is first for the author's own upgrade and R&D. Later, what is learnt here is meant to support niche corporate
+advisory.
+
 ## Status
 
 New. The first two projects run and are measured, both on simulated data and a noiseless simulator:

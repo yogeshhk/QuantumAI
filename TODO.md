@@ -7,10 +7,9 @@ Open actions only, in order. Rules: `CLAUDE.md`. Book and deck actions: `LaTeX/T
 - [ ] Run `git check-ignore LaTeX`, then commit and push. Commit `TeachingQuantumTech` too: the book folder has left it.
 
 ## Checks
-- [ ] README purpose line: it says to build something difficult and measure it honestly. It does not yet say this is for
-  the author's own upgrade and R&D, and later for niche corporate advisory. Add that.
-- [ ] Verify the code projects work: `portfolio-optimisation` (12 tests passed) and `delivery-routing` (13 passed) on
-  2026-12-25, in the existing `quantum` env. Their environment files are not yet built fresh.
+- [ ] Author verifies the README purpose lines: own upgrade and R&D first, niche corporate advisory later.
+- [ ] Author decides: a fresh build of either `environment.yml` gives the same conclusions but not the same tuned
+  figures (PyPI NumPy and SciPy against conda-forge with MKL). Keep the README note, or pin MKL builds.
 - [ ] Verify the book and deck are under `LaTeX/` and ignored: `.gitignore` lists `LaTeX/`; confirm with
   `git check-ignore LaTeX` that nothing under it was pushed.
 

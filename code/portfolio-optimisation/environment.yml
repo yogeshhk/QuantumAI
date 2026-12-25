@@ -1,7 +1,8 @@
-# The versions behind the published results. This file has not been used to build a fresh environment yet.
+# The versions behind the published results. A fresh build from this file passed the tests on 2026-12-25 (Windows).
 name: quantumai-portfolio
 channels:
   - conda-forge
+  - nodefaults  # one channel only: the solve is much faster
 dependencies:
   - python=3.11
   - pyyaml
