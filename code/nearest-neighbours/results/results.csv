@@ -1,0 +1,241 @@
+dataset,seed,method,rescaled,k,accuracy,same_answer_as_cosine,train_rows,test_rows
+iris,0,Majority class,,,0.32,,100,50
+iris,0,Euclidean,True,3,0.96,,100,50
+iris,0,Cosine,False,3,1.0,,100,50
+iris,0,"Quantum, exact",False,3,1.0,1.0,100,50
+iris,0,"Quantum, overlap, 10 shots",False,3,0.66,,100,50
+iris,0,"Quantum, overlap, 100 shots",False,3,0.846,,100,50
+iris,0,"Quantum, overlap, 1000 shots",False,3,0.97,,100,50
+iris,0,"Quantum, overlap, 10000 shots",False,3,0.988,,100,50
+iris,0,"Quantum, swap test, 10 shots",False,3,0.536,,100,50
+iris,0,"Quantum, swap test, 100 shots",False,3,0.838,,100,50
+iris,0,"Quantum, swap test, 1000 shots",False,3,0.944,,100,50
+iris,0,"Quantum, swap test, 10000 shots",False,3,0.988,,100,50
+iris,1,Majority class,,,0.32,,100,50
+iris,1,Euclidean,False,3,0.94,,100,50
+iris,1,Cosine,False,5,0.98,,100,50
+iris,1,"Quantum, exact",False,5,0.98,1.0,100,50
+iris,1,"Quantum, overlap, 10 shots",False,5,0.678,,100,50
+iris,1,"Quantum, overlap, 100 shots",False,5,0.904,,100,50
+iris,1,"Quantum, overlap, 1000 shots",False,5,0.96,,100,50
+iris,1,"Quantum, overlap, 10000 shots",False,5,0.962,,100,50
+iris,1,"Quantum, swap test, 10 shots",False,5,0.612,,100,50
+iris,1,"Quantum, swap test, 100 shots",False,5,0.84,,100,50
+iris,1,"Quantum, swap test, 1000 shots",False,5,0.964,,100,50
+iris,1,"Quantum, swap test, 10000 shots",False,5,0.972,,100,50
+iris,2,Majority class,,,0.32,,100,50
+iris,2,Euclidean,True,5,1.0,,100,50
+iris,2,Cosine,False,15,0.98,,100,50
+iris,2,"Quantum, exact",False,15,0.98,1.0,100,50
+iris,2,"Quantum, overlap, 10 shots",False,15,0.73,,100,50
+iris,2,"Quantum, overlap, 100 shots",False,15,0.956,,100,50
+iris,2,"Quantum, overlap, 1000 shots",False,15,0.96,,100,50
+iris,2,"Quantum, overlap, 10000 shots",False,15,0.962,,100,50
+iris,2,"Quantum, swap test, 10 shots",False,15,0.562,,100,50
+iris,2,"Quantum, swap test, 100 shots",False,15,0.926,,100,50
+iris,2,"Quantum, swap test, 1000 shots",False,15,0.966,,100,50
+iris,2,"Quantum, swap test, 10000 shots",False,15,0.964,,100,50
+iris,3,Majority class,,,0.32,,100,50
+iris,3,Euclidean,False,11,0.98,,100,50
+iris,3,Cosine,False,1,0.98,,100,50
+iris,3,"Quantum, exact",False,1,0.98,1.0,100,50
+iris,3,"Quantum, overlap, 10 shots",False,1,0.694,,100,50
+iris,3,"Quantum, overlap, 100 shots",False,1,0.818,,100,50
+iris,3,"Quantum, overlap, 1000 shots",False,1,0.958,,100,50
+iris,3,"Quantum, overlap, 10000 shots",False,1,0.976,,100,50
+iris,3,"Quantum, swap test, 10 shots",False,1,0.574,,100,50
+iris,3,"Quantum, swap test, 100 shots",False,1,0.78,,100,50
+iris,3,"Quantum, swap test, 1000 shots",False,1,0.934,,100,50
+iris,3,"Quantum, swap test, 10000 shots",False,1,0.978,,100,50
+iris,4,Majority class,,,0.32,,100,50
+iris,4,Euclidean,True,7,0.96,,100,50
+iris,4,Cosine,False,1,0.94,,100,50
+iris,4,"Quantum, exact",False,1,0.94,1.0,100,50
+iris,4,"Quantum, overlap, 10 shots",False,1,0.506,,100,50
+iris,4,"Quantum, overlap, 100 shots",False,1,0.72,,100,50
+iris,4,"Quantum, overlap, 1000 shots",False,1,0.938,,100,50
+iris,4,"Quantum, overlap, 10000 shots",False,1,0.958,,100,50
+iris,4,"Quantum, swap test, 10 shots",False,1,0.378,,100,50
+iris,4,"Quantum, swap test, 100 shots",False,1,0.674,,100,50
+iris,4,"Quantum, swap test, 1000 shots",False,1,0.894,,100,50
+iris,4,"Quantum, swap test, 10000 shots",False,1,0.948,,100,50
+iris,5,Majority class,,,0.32,,100,50
+iris,5,Euclidean,True,9,0.92,,100,50
+iris,5,Cosine,False,5,0.98,,100,50
+iris,5,"Quantum, exact",False,5,0.98,1.0,100,50
+iris,5,"Quantum, overlap, 10 shots",False,5,0.542,,100,50
+iris,5,"Quantum, overlap, 100 shots",False,5,0.838,,100,50
+iris,5,"Quantum, overlap, 1000 shots",False,5,0.958,,100,50
+iris,5,"Quantum, overlap, 10000 shots",False,5,0.978,,100,50
+iris,5,"Quantum, swap test, 10 shots",False,5,0.358,,100,50
+iris,5,"Quantum, swap test, 100 shots",False,5,0.732,,100,50
+iris,5,"Quantum, swap test, 1000 shots",False,5,0.954,,100,50
+iris,5,"Quantum, swap test, 10000 shots",False,5,0.97,,100,50
+iris,6,Majority class,,,0.32,,100,50
+iris,6,Euclidean,False,3,0.94,,100,50
+iris,6,Cosine,False,1,0.96,,100,50
+iris,6,"Quantum, exact",False,1,0.96,1.0,100,50
+iris,6,"Quantum, overlap, 10 shots",False,1,0.55,,100,50
+iris,6,"Quantum, overlap, 100 shots",False,1,0.75,,100,50
+iris,6,"Quantum, overlap, 1000 shots",False,1,0.944,,100,50
+iris,6,"Quantum, overlap, 10000 shots",False,1,0.96,,100,50
+iris,6,"Quantum, swap test, 10 shots",False,1,0.36,,100,50
+iris,6,"Quantum, swap test, 100 shots",False,1,0.696,,100,50
+iris,6,"Quantum, swap test, 1000 shots",False,1,0.92,,100,50
+iris,6,"Quantum, swap test, 10000 shots",False,1,0.96,,100,50
+iris,7,Majority class,,,0.32,,100,50
+iris,7,Euclidean,False,5,0.96,,100,50
+iris,7,Cosine,False,1,0.98,,100,50
+iris,7,"Quantum, exact",False,1,0.98,1.0,100,50
+iris,7,"Quantum, overlap, 10 shots",False,1,0.634,,100,50
+iris,7,"Quantum, overlap, 100 shots",False,1,0.76,,100,50
+iris,7,"Quantum, overlap, 1000 shots",False,1,0.962,,100,50
+iris,7,"Quantum, overlap, 10000 shots",False,1,0.974,,100,50
+iris,7,"Quantum, swap test, 10 shots",False,1,0.53,,100,50
+iris,7,"Quantum, swap test, 100 shots",False,1,0.706,,100,50
+iris,7,"Quantum, swap test, 1000 shots",False,1,0.924,,100,50
+iris,7,"Quantum, swap test, 10000 shots",False,1,0.966,,100,50
+iris,8,Majority class,,,0.32,,100,50
+iris,8,Euclidean,True,5,0.88,,100,50
+iris,8,Cosine,False,11,0.94,,100,50
+iris,8,"Quantum, exact",False,11,0.94,1.0,100,50
+iris,8,"Quantum, overlap, 10 shots",False,11,0.692,,100,50
+iris,8,"Quantum, overlap, 100 shots",False,11,0.904,,100,50
+iris,8,"Quantum, overlap, 1000 shots",False,11,0.958,,100,50
+iris,8,"Quantum, overlap, 10000 shots",False,11,0.938,,100,50
+iris,8,"Quantum, swap test, 10 shots",False,11,0.594,,100,50
+iris,8,"Quantum, swap test, 100 shots",False,11,0.876,,100,50
+iris,8,"Quantum, swap test, 1000 shots",False,11,0.964,,100,50
+iris,8,"Quantum, swap test, 10000 shots",False,11,0.946,,100,50
+iris,9,Majority class,,,0.32,,100,50
+iris,9,Euclidean,True,9,0.96,,100,50
+iris,9,Cosine,False,5,0.96,,100,50
+iris,9,"Quantum, exact",False,5,0.96,1.0,100,50
+iris,9,"Quantum, overlap, 10 shots",False,5,0.75,,100,50
+iris,9,"Quantum, overlap, 100 shots",False,5,0.92,,100,50
+iris,9,"Quantum, overlap, 1000 shots",False,5,0.964,,100,50
+iris,9,"Quantum, overlap, 10000 shots",False,5,0.966,,100,50
+iris,9,"Quantum, swap test, 10 shots",False,5,0.65,,100,50
+iris,9,"Quantum, swap test, 100 shots",False,5,0.83,,100,50
+iris,9,"Quantum, swap test, 1000 shots",False,5,0.966,,100,50
+iris,9,"Quantum, swap test, 10000 shots",False,5,0.966,,100,50
+wine,0,Majority class,,,0.397436,,100,78
+wine,0,Euclidean,True,5,0.961538,,100,78
+wine,0,Cosine,True,3,0.935897,,100,78
+wine,0,"Quantum, exact",True,3,0.935897,1.0,100,78
+wine,0,"Quantum, overlap, 10 shots",True,3,0.664103,,100,78
+wine,0,"Quantum, overlap, 100 shots",True,3,0.905128,,100,78
+wine,0,"Quantum, overlap, 1000 shots",True,3,0.920513,,100,78
+wine,0,"Quantum, overlap, 10000 shots",True,3,0.929487,,100,78
+wine,0,"Quantum, swap test, 10 shots",True,3,0.507692,,100,78
+wine,0,"Quantum, swap test, 100 shots",True,3,0.894872,,100,78
+wine,0,"Quantum, swap test, 1000 shots",True,3,0.919231,,100,78
+wine,0,"Quantum, swap test, 10000 shots",True,3,0.932051,,100,78
+wine,1,Majority class,,,0.397436,,100,78
+wine,1,Euclidean,True,3,0.948718,,100,78
+wine,1,Cosine,True,1,0.910256,,100,78
+wine,1,"Quantum, exact",True,1,0.910256,1.0,100,78
+wine,1,"Quantum, overlap, 10 shots",True,1,0.742308,,100,78
+wine,1,"Quantum, overlap, 100 shots",True,1,0.903846,,100,78
+wine,1,"Quantum, overlap, 1000 shots",True,1,0.912821,,100,78
+wine,1,"Quantum, overlap, 10000 shots",True,1,0.910256,,100,78
+wine,1,"Quantum, swap test, 10 shots",True,1,0.615385,,100,78
+wine,1,"Quantum, swap test, 100 shots",True,1,0.898718,,100,78
+wine,1,"Quantum, swap test, 1000 shots",True,1,0.920513,,100,78
+wine,1,"Quantum, swap test, 10000 shots",True,1,0.915385,,100,78
+wine,2,Majority class,,,0.397436,,100,78
+wine,2,Euclidean,True,1,0.948718,,100,78
+wine,2,Cosine,True,1,0.935897,,100,78
+wine,2,"Quantum, exact",True,1,0.935897,1.0,100,78
+wine,2,"Quantum, overlap, 10 shots",True,1,0.625641,,100,78
+wine,2,"Quantum, overlap, 100 shots",True,1,0.924359,,100,78
+wine,2,"Quantum, overlap, 1000 shots",True,1,0.944872,,100,78
+wine,2,"Quantum, overlap, 10000 shots",True,1,0.935897,,100,78
+wine,2,"Quantum, swap test, 10 shots",True,1,0.430769,,100,78
+wine,2,"Quantum, swap test, 100 shots",True,1,0.898718,,100,78
+wine,2,"Quantum, swap test, 1000 shots",True,1,0.942308,,100,78
+wine,2,"Quantum, swap test, 10000 shots",True,1,0.944872,,100,78
+wine,3,Majority class,,,0.397436,,100,78
+wine,3,Euclidean,True,15,0.935897,,100,78
+wine,3,Cosine,True,3,0.897436,,100,78
+wine,3,"Quantum, exact",True,3,0.897436,1.0,100,78
+wine,3,"Quantum, overlap, 10 shots",True,3,0.747436,,100,78
+wine,3,"Quantum, overlap, 100 shots",True,3,0.905128,,100,78
+wine,3,"Quantum, overlap, 1000 shots",True,3,0.89359,,100,78
+wine,3,"Quantum, overlap, 10000 shots",True,3,0.898718,,100,78
+wine,3,"Quantum, swap test, 10 shots",True,3,0.548718,,100,78
+wine,3,"Quantum, swap test, 100 shots",True,3,0.916667,,100,78
+wine,3,"Quantum, swap test, 1000 shots",True,3,0.897436,,100,78
+wine,3,"Quantum, swap test, 10000 shots",True,3,0.896154,,100,78
+wine,4,Majority class,,,0.397436,,100,78
+wine,4,Euclidean,True,15,0.961538,,100,78
+wine,4,Cosine,True,1,0.961538,,100,78
+wine,4,"Quantum, exact",True,1,0.961538,1.0,100,78
+wine,4,"Quantum, overlap, 10 shots",True,1,0.55641,,100,78
+wine,4,"Quantum, overlap, 100 shots",True,1,0.911538,,100,78
+wine,4,"Quantum, overlap, 1000 shots",True,1,0.951282,,100,78
+wine,4,"Quantum, overlap, 10000 shots",True,1,0.951282,,100,78
+wine,4,"Quantum, swap test, 10 shots",True,1,0.401282,,100,78
+wine,4,"Quantum, swap test, 100 shots",True,1,0.85641,,100,78
+wine,4,"Quantum, swap test, 1000 shots",True,1,0.94359,,100,78
+wine,4,"Quantum, swap test, 10000 shots",True,1,0.953846,,100,78
+wine,5,Majority class,,,0.397436,,100,78
+wine,5,Euclidean,True,1,0.948718,,100,78
+wine,5,Cosine,True,1,0.923077,,100,78
+wine,5,"Quantum, exact",True,1,0.923077,1.0,100,78
+wine,5,"Quantum, overlap, 10 shots",True,1,0.397436,,100,78
+wine,5,"Quantum, overlap, 100 shots",True,1,0.885897,,100,78
+wine,5,"Quantum, overlap, 1000 shots",True,1,0.912821,,100,78
+wine,5,"Quantum, overlap, 10000 shots",True,1,0.921795,,100,78
+wine,5,"Quantum, swap test, 10 shots",True,1,0.266667,,100,78
+wine,5,"Quantum, swap test, 100 shots",True,1,0.796154,,100,78
+wine,5,"Quantum, swap test, 1000 shots",True,1,0.919231,,100,78
+wine,5,"Quantum, swap test, 10000 shots",True,1,0.917949,,100,78
+wine,6,Majority class,,,0.397436,,100,78
+wine,6,Euclidean,True,1,0.910256,,100,78
+wine,6,Cosine,True,5,0.897436,,100,78
+wine,6,"Quantum, exact",True,5,0.897436,1.0,100,78
+wine,6,"Quantum, overlap, 10 shots",True,5,0.802564,,100,78
+wine,6,"Quantum, overlap, 100 shots",True,5,0.9,,100,78
+wine,6,"Quantum, overlap, 1000 shots",True,5,0.902564,,100,78
+wine,6,"Quantum, overlap, 10000 shots",True,5,0.901282,,100,78
+wine,6,"Quantum, swap test, 10 shots",True,5,0.676923,,100,78
+wine,6,"Quantum, swap test, 100 shots",True,5,0.897436,,100,78
+wine,6,"Quantum, swap test, 1000 shots",True,5,0.901282,,100,78
+wine,6,"Quantum, swap test, 10000 shots",True,5,0.901282,,100,78
+wine,7,Majority class,,,0.397436,,100,78
+wine,7,Euclidean,True,7,0.948718,,100,78
+wine,7,Cosine,True,1,0.910256,,100,78
+wine,7,"Quantum, exact",True,1,0.910256,1.0,100,78
+wine,7,"Quantum, overlap, 10 shots",True,1,0.615385,,100,78
+wine,7,"Quantum, overlap, 100 shots",True,1,0.891026,,100,78
+wine,7,"Quantum, overlap, 1000 shots",True,1,0.915385,,100,78
+wine,7,"Quantum, overlap, 10000 shots",True,1,0.910256,,100,78
+wine,7,"Quantum, swap test, 10 shots",True,1,0.484615,,100,78
+wine,7,"Quantum, swap test, 100 shots",True,1,0.869231,,100,78
+wine,7,"Quantum, swap test, 1000 shots",True,1,0.915385,,100,78
+wine,7,"Quantum, swap test, 10000 shots",True,1,0.911538,,100,78
+wine,8,Majority class,,,0.397436,,100,78
+wine,8,Euclidean,True,15,0.948718,,100,78
+wine,8,Cosine,True,5,0.935897,,100,78
+wine,8,"Quantum, exact",True,5,0.935897,1.0,100,78
+wine,8,"Quantum, overlap, 10 shots",True,5,0.726923,,100,78
+wine,8,"Quantum, overlap, 100 shots",True,5,0.930769,,100,78
+wine,8,"Quantum, overlap, 1000 shots",True,5,0.942308,,100,78
+wine,8,"Quantum, overlap, 10000 shots",True,5,0.933333,,100,78
+wine,8,"Quantum, swap test, 10 shots",True,5,0.589744,,100,78
+wine,8,"Quantum, swap test, 100 shots",True,5,0.930769,,100,78
+wine,8,"Quantum, swap test, 1000 shots",True,5,0.934615,,100,78
+wine,8,"Quantum, swap test, 10000 shots",True,5,0.934615,,100,78
+wine,9,Majority class,,,0.397436,,100,78
+wine,9,Euclidean,True,9,0.948718,,100,78
+wine,9,Cosine,True,15,0.923077,,100,78
+wine,9,"Quantum, exact",True,15,0.923077,1.0,100,78
+wine,9,"Quantum, overlap, 10 shots",True,15,0.879487,,100,78
+wine,9,"Quantum, overlap, 100 shots",True,15,0.908974,,100,78
+wine,9,"Quantum, overlap, 1000 shots",True,15,0.920513,,100,78
+wine,9,"Quantum, overlap, 10000 shots",True,15,0.923077,,100,78
+wine,9,"Quantum, swap test, 10 shots",True,15,0.839744,,100,78
+wine,9,"Quantum, swap test, 100 shots",True,15,0.911538,,100,78
+wine,9,"Quantum, swap test, 1000 shots",True,15,0.916667,,100,78
+wine,9,"Quantum, swap test, 10000 shots",True,15,0.924359,,100,78

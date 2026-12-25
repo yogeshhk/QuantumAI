@@ -1,0 +1,14 @@
+# Choices for this project. Change this file, not the code.
+datasets: [moons, breast_cancer]
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]   # one split, one moons sample and one set of starting weights per seed
+train_rows: 80
+valid_rows: 40                          # used only to choose the size and the learning rate
+moons_rows: 520
+moons_noise: 0.2
+
+# Both networks: same loss, optimiser, steps and number of settings. Sizes are paired by number of weights.
+layers: [1, 2, 3, 4]                    # quantum circuit: 8, 14, 20, 26 trained numbers
+hidden: [2, 3, 5, 6]                    # classical network: 9, 13, 21, 25 trained numbers
+learning_rates: [0.03, 0.1]
+steps: 150
+threads: 4

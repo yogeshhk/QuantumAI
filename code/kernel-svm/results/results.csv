@@ -1,0 +1,161 @@
+dataset,seed,method,accuracy,setting,train_circuits,test_circuits
+moons,0,Majority class,0.5,,,
+moons,0,Linear SVM,0.8825,C=0.1; kernel=linear,,
+moons,0,RBF SVM,0.9625,C=1; gamma=3; kernel=rbf,,
+moons,0,Quantum kernel SVM,0.925,C=100; kernel=scale=0.4,7140,15200
+moons,0,"Quantum kernel SVM, 100 shots",0.865,,,
+moons,0,"Quantum kernel SVM, 1000 shots",0.8825,,,
+moons,0,"Quantum kernel SVM, 10000 shots",0.845,,,
+moons,0,"Quantum kernel SVM, no entangling gate",0.9275,C=100; kernel=scale=0.4,7140,14800
+moons,1,Majority class,0.5,,,
+moons,1,Linear SVM,0.865,C=1; kernel=linear,,
+moons,1,RBF SVM,0.965,C=1; gamma=10; kernel=rbf,,
+moons,1,Quantum kernel SVM,0.8975,C=10; kernel=scale=0.4,7140,17600
+moons,1,"Quantum kernel SVM, 100 shots",0.88,,,
+moons,1,"Quantum kernel SVM, 1000 shots",0.8875,,,
+moons,1,"Quantum kernel SVM, 10000 shots",0.885,,,
+moons,1,"Quantum kernel SVM, no entangling gate",0.9125,C=100; kernel=scale=0.4,7140,12800
+moons,2,Majority class,0.5,,,
+moons,2,Linear SVM,0.8925,C=1; kernel=linear,,
+moons,2,RBF SVM,0.9525,C=10; gamma=3; kernel=rbf,,
+moons,2,Quantum kernel SVM,0.95,C=100; kernel=scale=0.2,7140,14400
+moons,2,"Quantum kernel SVM, 100 shots",0.9025,,,
+moons,2,"Quantum kernel SVM, 1000 shots",0.8975,,,
+moons,2,"Quantum kernel SVM, 10000 shots",0.915,,,
+moons,2,"Quantum kernel SVM, no entangling gate",0.9425,C=100; kernel=scale=0.2,7140,15200
+moons,3,Majority class,0.5,,,
+moons,3,Linear SVM,0.855,C=1; kernel=linear,,
+moons,3,RBF SVM,0.9575,C=0.1; gamma=3; kernel=rbf,,
+moons,3,Quantum kernel SVM,0.92,C=100; kernel=scale=0.4,7140,8400
+moons,3,"Quantum kernel SVM, 100 shots",0.8225,,,
+moons,3,"Quantum kernel SVM, 1000 shots",0.8575,,,
+moons,3,"Quantum kernel SVM, 10000 shots",0.9125,,,
+moons,3,"Quantum kernel SVM, no entangling gate",0.92,C=100; kernel=scale=0.2,7140,11200
+moons,4,Majority class,0.5,,,
+moons,4,Linear SVM,0.8725,C=0.1; kernel=linear,,
+moons,4,RBF SVM,0.9525,C=10; gamma=3; kernel=rbf,,
+moons,4,Quantum kernel SVM,0.9225,C=100; kernel=scale=0.4,7140,14400
+moons,4,"Quantum kernel SVM, 100 shots",0.865,,,
+moons,4,"Quantum kernel SVM, 1000 shots",0.88,,,
+moons,4,"Quantum kernel SVM, 10000 shots",0.92,,,
+moons,4,"Quantum kernel SVM, no entangling gate",0.9275,C=100; kernel=scale=0.4,7140,14000
+moons,5,Majority class,0.5,,,
+moons,5,Linear SVM,0.875,C=0.1; kernel=linear,,
+moons,5,RBF SVM,0.9475,C=1; gamma=10; kernel=rbf,,
+moons,5,Quantum kernel SVM,0.9375,C=100; kernel=scale=0.4,7140,10400
+moons,5,"Quantum kernel SVM, 100 shots",0.8725,,,
+moons,5,"Quantum kernel SVM, 1000 shots",0.885,,,
+moons,5,"Quantum kernel SVM, 10000 shots",0.9325,,,
+moons,5,"Quantum kernel SVM, no entangling gate",0.9225,C=100; kernel=scale=0.4,7140,8400
+moons,6,Majority class,0.5,,,
+moons,6,Linear SVM,0.8525,C=10; kernel=linear,,
+moons,6,RBF SVM,0.935,C=10; gamma=3; kernel=rbf,,
+moons,6,Quantum kernel SVM,0.915,C=100; kernel=scale=0.4,7140,13600
+moons,6,"Quantum kernel SVM, 100 shots",0.8725,,,
+moons,6,"Quantum kernel SVM, 1000 shots",0.875,,,
+moons,6,"Quantum kernel SVM, 10000 shots",0.9075,,,
+moons,6,"Quantum kernel SVM, no entangling gate",0.925,C=100; kernel=scale=0.4,7140,12400
+moons,7,Majority class,0.5,,,
+moons,7,Linear SVM,0.835,C=1; kernel=linear,,
+moons,7,RBF SVM,0.96,C=1; gamma=3; kernel=rbf,,
+moons,7,Quantum kernel SVM,0.9075,C=100; kernel=scale=0.4,7140,10800
+moons,7,"Quantum kernel SVM, 100 shots",0.875,,,
+moons,7,"Quantum kernel SVM, 1000 shots",0.89,,,
+moons,7,"Quantum kernel SVM, 10000 shots",0.9,,,
+moons,7,"Quantum kernel SVM, no entangling gate",0.925,C=100; kernel=scale=0.4,7140,10400
+moons,8,Majority class,0.5,,,
+moons,8,Linear SVM,0.865,C=0.1; kernel=linear,,
+moons,8,RBF SVM,0.95,C=100; gamma=3; kernel=rbf,,
+moons,8,Quantum kernel SVM,0.915,C=100; kernel=scale=0.4,7140,12000
+moons,8,"Quantum kernel SVM, 100 shots",0.7625,,,
+moons,8,"Quantum kernel SVM, 1000 shots",0.815,,,
+moons,8,"Quantum kernel SVM, 10000 shots",0.9075,,,
+moons,8,"Quantum kernel SVM, no entangling gate",0.895,C=100; kernel=scale=0.4,7140,12000
+moons,9,Majority class,0.5,,,
+moons,9,Linear SVM,0.8525,C=1; kernel=linear,,
+moons,9,RBF SVM,0.95,C=0.1; gamma=3; kernel=rbf,,
+moons,9,Quantum kernel SVM,0.935,C=100; kernel=scale=0.4,7140,10000
+moons,9,"Quantum kernel SVM, 100 shots",0.87,,,
+moons,9,"Quantum kernel SVM, 1000 shots",0.9075,,,
+moons,9,"Quantum kernel SVM, 10000 shots",0.9275,,,
+moons,9,"Quantum kernel SVM, no entangling gate",0.9325,C=100; kernel=scale=0.4,7140,8800
+breast_cancer,0,Majority class,0.628062,,,
+breast_cancer,0,Linear SVM,0.924276,C=0.1; kernel=linear,,
+breast_cancer,0,RBF SVM,0.924276,C=1; gamma=0.1; kernel=rbf,,
+breast_cancer,0,Quantum kernel SVM,0.933185,C=10; kernel=scale=0.1,7140,16613
+breast_cancer,0,"Quantum kernel SVM, 100 shots",0.890869,,,
+breast_cancer,0,"Quantum kernel SVM, 1000 shots",0.917595,,,
+breast_cancer,0,"Quantum kernel SVM, 10000 shots",0.939866,,,
+breast_cancer,0,"Quantum kernel SVM, no entangling gate",0.928731,C=10; kernel=scale=0.1,7140,16613
+breast_cancer,1,Majority class,0.628062,,,
+breast_cancer,1,Linear SVM,0.948775,C=10; kernel=linear,,
+breast_cancer,1,RBF SVM,0.937639,C=100; gamma=0.3; kernel=rbf,,
+breast_cancer,1,Quantum kernel SVM,0.933185,C=100; kernel=scale=0.2,7140,10327
+breast_cancer,1,"Quantum kernel SVM, 100 shots",0.875278,,,
+breast_cancer,1,"Quantum kernel SVM, 1000 shots",0.917595,,,
+breast_cancer,1,"Quantum kernel SVM, 10000 shots",0.930958,,,
+breast_cancer,1,"Quantum kernel SVM, no entangling gate",0.89755,C=100; kernel=scale=0.4,7140,10776
+breast_cancer,2,Majority class,0.628062,,,
+breast_cancer,2,Linear SVM,0.946548,C=1; kernel=linear,,
+breast_cancer,2,RBF SVM,0.944321,C=10; gamma=0.03; kernel=rbf,,
+breast_cancer,2,Quantum kernel SVM,0.944321,C=100; kernel=scale=0.05,7140,13470
+breast_cancer,2,"Quantum kernel SVM, 100 shots",0.884187,,,
+breast_cancer,2,"Quantum kernel SVM, 1000 shots",0.917595,,,
+breast_cancer,2,"Quantum kernel SVM, 10000 shots",0.922049,,,
+breast_cancer,2,"Quantum kernel SVM, no entangling gate",0.944321,C=100; kernel=scale=0.05,7140,13470
+breast_cancer,3,Majority class,0.628062,,,
+breast_cancer,3,Linear SVM,0.922049,C=0.1; kernel=linear,,
+breast_cancer,3,RBF SVM,0.924276,C=1; gamma=0.03; kernel=rbf,,
+breast_cancer,3,Quantum kernel SVM,0.922049,C=10; kernel=scale=0.05,7140,23348
+breast_cancer,3,"Quantum kernel SVM, 100 shots",0.879733,,,
+breast_cancer,3,"Quantum kernel SVM, 1000 shots",0.922049,,,
+breast_cancer,3,"Quantum kernel SVM, 10000 shots",0.922049,,,
+breast_cancer,3,"Quantum kernel SVM, no entangling gate",0.933185,C=10; kernel=scale=0.2,7140,11674
+breast_cancer,4,Majority class,0.628062,,,
+breast_cancer,4,Linear SVM,0.937639,C=100; kernel=linear,,
+breast_cancer,4,RBF SVM,0.933185,C=10; gamma=0.1; kernel=rbf,,
+breast_cancer,4,Quantum kernel SVM,0.937639,C=100; kernel=scale=0.05,7140,14368
+breast_cancer,4,"Quantum kernel SVM, 100 shots",0.88196,,,
+breast_cancer,4,"Quantum kernel SVM, 1000 shots",0.899777,,,
+breast_cancer,4,"Quantum kernel SVM, 10000 shots",0.922049,,,
+breast_cancer,4,"Quantum kernel SVM, no entangling gate",0.942094,C=100; kernel=scale=0.05,7140,14368
+breast_cancer,5,Majority class,0.628062,,,
+breast_cancer,5,Linear SVM,0.935412,C=1; kernel=linear,,
+breast_cancer,5,RBF SVM,0.933185,C=10; gamma=0.03; kernel=rbf,,
+breast_cancer,5,Quantum kernel SVM,0.935412,C=100; kernel=scale=0.1,7140,12572
+breast_cancer,5,"Quantum kernel SVM, 100 shots",0.908686,,,
+breast_cancer,5,"Quantum kernel SVM, 1000 shots",0.928731,,,
+breast_cancer,5,"Quantum kernel SVM, 10000 shots",0.926503,,,
+breast_cancer,5,"Quantum kernel SVM, no entangling gate",0.935412,C=100; kernel=scale=0.1,7140,12572
+breast_cancer,6,Majority class,0.628062,,,
+breast_cancer,6,Linear SVM,0.933185,C=1; kernel=linear,,
+breast_cancer,6,RBF SVM,0.939866,C=100; gamma=0.03; kernel=rbf,,
+breast_cancer,6,Quantum kernel SVM,0.948775,C=100; kernel=scale=0.1,7140,9429
+breast_cancer,6,"Quantum kernel SVM, 100 shots",0.922049,,,
+breast_cancer,6,"Quantum kernel SVM, 1000 shots",0.908686,,,
+breast_cancer,6,"Quantum kernel SVM, 10000 shots",0.935412,,,
+breast_cancer,6,"Quantum kernel SVM, no entangling gate",0.942094,C=100; kernel=scale=0.1,7140,8980
+breast_cancer,7,Majority class,0.628062,,,
+breast_cancer,7,Linear SVM,0.939866,C=100; kernel=linear,,
+breast_cancer,7,RBF SVM,0.924276,C=10; gamma=0.1; kernel=rbf,,
+breast_cancer,7,Quantum kernel SVM,0.926503,C=100; kernel=scale=0.1,7140,8980
+breast_cancer,7,"Quantum kernel SVM, 100 shots",0.915367,,,
+breast_cancer,7,"Quantum kernel SVM, 1000 shots",0.908686,,,
+breast_cancer,7,"Quantum kernel SVM, 10000 shots",0.922049,,,
+breast_cancer,7,"Quantum kernel SVM, no entangling gate",0.926503,C=100; kernel=scale=0.1,7140,8980
+breast_cancer,8,Majority class,0.628062,,,
+breast_cancer,8,Linear SVM,0.908686,C=0.1; kernel=linear,,
+breast_cancer,8,RBF SVM,0.915367,C=1; gamma=1; kernel=rbf,,
+breast_cancer,8,Quantum kernel SVM,0.908686,C=10; kernel=scale=0.1,7140,17511
+breast_cancer,8,"Quantum kernel SVM, 100 shots",0.904232,,,
+breast_cancer,8,"Quantum kernel SVM, 1000 shots",0.919822,,,
+breast_cancer,8,"Quantum kernel SVM, 10000 shots",0.910913,,,
+breast_cancer,8,"Quantum kernel SVM, no entangling gate",0.91314,C=10; kernel=scale=0.1,7140,17511
+breast_cancer,9,Majority class,0.628062,,,
+breast_cancer,9,Linear SVM,0.933185,C=100; kernel=linear,,
+breast_cancer,9,RBF SVM,0.935412,C=10; gamma=0.03; kernel=rbf,,
+breast_cancer,9,Quantum kernel SVM,0.935412,C=10; kernel=scale=0.1,7140,17062
+breast_cancer,9,"Quantum kernel SVM, 100 shots",0.875278,,,
+breast_cancer,9,"Quantum kernel SVM, 1000 shots",0.930958,,,
+breast_cancer,9,"Quantum kernel SVM, 10000 shots",0.933185,,,
+breast_cancer,9,"Quantum kernel SVM, no entangling gate",0.933185,C=10; kernel=scale=0.1,7140,17960

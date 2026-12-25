@@ -1,0 +1,10 @@
+# Choices for this project. Change this file, not the code.
+datasets: [iris, wine]
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]   # one random split per seed
+train_rows: 100
+
+folds: 5
+neighbours: [1, 3, 5, 7, 9, 11, 15]     # tried by cross-validation, separately for each distance
+
+shots: [10, 100, 1000, 10000]           # measurements per pair of rows
+repeats: 10                             # fresh measurement noise on each split

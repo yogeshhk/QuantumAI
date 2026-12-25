@@ -12,7 +12,10 @@ advisory.
 
 New. The first two projects run and are measured, both on simulated data and a noiseless simulator:
 [portfolio optimisation](code/portfolio-optimisation/) and [delivery routing](code/delivery-routing/). In both, simple
-classical methods beat the quantum approach. What is next is in [`TODO.md`](TODO.md).
+classical methods beat the quantum approach. Two small two-qubit projects are measured as well, a
+[quantum kernel SVM](code/kernel-svm/) and [nearest neighbours](code/nearest-neighbours/); neither beats its best
+classical baseline by a meaningful margin. A [small neural network](code/small-neural-network/) is built but not
+measured yet. What is next is in [`TODO.md`](TODO.md).
 
 ## Scope
 

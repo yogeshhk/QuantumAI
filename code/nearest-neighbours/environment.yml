@@ -1,0 +1,15 @@
+# The versions behind the published results. Written on 2026-12-25; not yet built fresh from this file.
+name: quantumai-neighbours
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pyyaml
+  - pip
+  - pip:
+      - numpy==2.2.6
+      - scipy==1.15.3
+      - scikit-learn==1.9.1
+      - qiskit==2.5.1
+      - qiskit-aer==0.17.2
