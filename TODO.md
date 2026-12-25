@@ -4,14 +4,13 @@ Open actions only, in order. Rules: `CLAUDE.md`. Book and deck actions: `LaTeX/T
 
 ## Author: now
 - [ ] Back up `LaTeX/` to the mirror drive. It is gitignored, so this is its only second copy.
-- [ ] Run `git check-ignore LaTeX`, then commit and push. Commit `TeachingQuantumTech` too: the book folder has left it.
+- [ ] Run `git check-ignore LaTeX` (nothing under it may be pushed), then commit and push. Commit
+  `TeachingQuantumTech` too: the book folder has left it.
 
 ## Checks
 - [ ] Author verifies the README purpose lines: own upgrade and R&D first, niche corporate advisory later.
 - [ ] Author decides: a fresh build of either `environment.yml` gives the same conclusions but not the same tuned
   figures (PyPI NumPy and SciPy against conda-forge with MKL). Keep the README note, or pin MKL builds.
-- [ ] Verify the book and deck are under `LaTeX/` and ignored: `.gitignore` lists `LaTeX/`; confirm with
-  `git check-ignore LaTeX` that nothing under it was pushed.
 
 ## Source paper
 The author's copy is in `LaTeX/refs/`. Its licence is CC BY-NC-ND 4.0.
