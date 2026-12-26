@@ -18,7 +18,6 @@ The author's copy is in `LaTeX/refs/`. Its licence is CC BY-NC-ND 4.0.
 ## Code projects
 Scale: small data sets, few qubits, local simulators only (Qiskit or PennyLane), CPU only, each beside a classical
 baseline, with a README. The projects for QML, QNLP, QNN and optimization are built and measured.
-- [ ] Put them in the book (resume steps in `LaTeX/TODO.md`), then a correctness check of the whole book.
 Real project code needs Opus or the author's yes.
 - [ ] Author picks the next larger project. Proposed, best first; none is started:
   1. Noise study: the kernel and the neural network again with simulated gate errors, with and without error mitigation.
