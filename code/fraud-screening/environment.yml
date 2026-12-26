@@ -1,0 +1,15 @@
+# The versions the tests passed with. Written on 2026-12-26; not yet built fresh from this file.
+name: quantumai-fraud-screening
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pyyaml
+  - pip
+  - pip:
+      - numpy==2.2.6
+      - scipy==1.15.3
+      - scikit-learn==1.9.1
+      - pennylane==0.42.3
+      - qiskit==2.5.1    # used by one test, to check the circuit

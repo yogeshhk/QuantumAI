@@ -5,8 +5,9 @@ Coding projects in Quantum AI, run on simulators. The `CLAUDE.md` above this rep
 ## Scope
 - In: AI, ML, deep learning, NLP, LLM projects, including simulated portfolio optimisation and logistics.
 - Out: games, game theory, cryptography, quantum communication.
-- Say "Quantum AI". Do not write "QML" or "quantum machine learning" in our own text or file names (author,
-  2026-12-25). Titles of cited works and the PennyLane `qml` import alias stay.
+- "Quantum AI" is the name of the whole: it covers quantum machine learning (QML), quantum natural language
+  processing (QNLP) and quantum neural networks (QNN). Use it for the subject, book, workshop, folders and files.
+  Write "QML" only for that specific area, never as a name for the whole (author, 2026-12-26).
 
 ## Evidence
 - Never invent a result. A number exists only if a script produced it; say "pending" otherwise.

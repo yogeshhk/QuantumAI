@@ -60,5 +60,7 @@ first. Health ideas are learning exercises, not diagnostic tools.
 
 ## Already built
 
-Simulated [portfolio optimisation](../code/portfolio-optimisation/) and simulated
-[delivery routing](../code/delivery-routing/) come from our own plan, not from the survey.
+These come from our own plan, not from the survey: [portfolio optimisation](../code/portfolio-optimisation/),
+[delivery routing](../code/delivery-routing/), [kernel SVM](../code/kernel-svm/),
+[nearest neighbours](../code/nearest-neighbours/), [small neural network](../code/small-neural-network/),
+[fraud screening](../code/fraud-screening/) and [text routing](../code/text-routing/).

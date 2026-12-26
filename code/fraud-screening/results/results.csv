@@ -1,0 +1,71 @@
+seed,method,average_precision,caught,setting,support_vectors
+0,Random order,0.021997,0.021739,,
+0,Logistic regression,0.351596,0.423913,C=0.1,
+0,Random forest,0.528907,0.5,min_samples_leaf=2; max_features=1,
+0,RBF kernel SVM,0.568874,0.576087,0.01; C=100,61
+0,Quantum kernel SVM,0.558605,0.554348,0.1; C=100,59
+0,"Quantum kernel SVM, 1000 shots",0.337971,0.347826,,
+0,"Quantum kernel SVM, no entangling gates",0.561988,0.543478,0.1; C=100,58
+1,Random order,0.020548,0.018692,,
+1,Logistic regression,0.402376,0.401869,C=0.001,
+1,Random forest,0.434537,0.448598,min_samples_leaf=16; max_features=2,
+1,RBF kernel SVM,0.557132,0.523364,0.01; C=10,137
+1,Quantum kernel SVM,0.56132,0.53271,0.1; C=10,132
+1,"Quantum kernel SVM, 1000 shots",0.447633,0.448598,,
+1,"Quantum kernel SVM, no entangling gates",0.551855,0.523364,0.1; C=10,133
+2,Random order,0.02539,0.036364,,
+2,Logistic regression,0.50773,0.509091,C=0.1,
+2,Random forest,0.510447,0.454545,min_samples_leaf=4; max_features=2,
+2,RBF kernel SVM,0.617989,0.554545,0.01; C=100,81
+2,Quantum kernel SVM,0.61364,0.563636,0.05; C=100,106
+2,"Quantum kernel SVM, 1000 shots",0.337924,0.381818,,
+2,"Quantum kernel SVM, no entangling gates",0.621063,0.563636,0.1; C=10,108
+3,Random order,0.024046,0.018868,,
+3,Logistic regression,0.484611,0.462264,C=30,
+3,Random forest,0.542792,0.509434,min_samples_leaf=8; max_features=3,
+3,RBF kernel SVM,0.637767,0.59434,0.1; C=0.1,183
+3,Quantum kernel SVM,0.648577,0.59434,0.1; C=100,80
+3,"Quantum kernel SVM, 1000 shots",0.438647,0.433962,,
+3,"Quantum kernel SVM, no entangling gates",0.638559,0.59434,0.1; C=100,81
+4,Random order,0.020048,0.009091,,
+4,Logistic regression,0.433339,0.454545,C=0.1,
+4,Random forest,0.54407,0.490909,min_samples_leaf=4; max_features=3,
+4,RBF kernel SVM,0.590174,0.563636,0.03; C=100,56
+4,Quantum kernel SVM,0.612037,0.554545,0.1; C=100,69
+4,"Quantum kernel SVM, 1000 shots",0.40297,0.390909,,
+4,"Quantum kernel SVM, no entangling gates",0.620206,0.545455,0.1; C=100,71
+5,Random order,0.024183,0.009009,,
+5,Logistic regression,0.457619,0.459459,C=0.01,
+5,Random forest,0.565483,0.522523,min_samples_leaf=4; max_features=1,
+5,RBF kernel SVM,0.640294,0.585586,0.03; C=100,88
+5,Quantum kernel SVM,0.621817,0.612613,0.1; C=10,108
+5,"Quantum kernel SVM, 1000 shots",0.457768,0.477477,,
+5,"Quantum kernel SVM, no entangling gates",0.613064,0.585586,0.1; C=10,108
+6,Random order,0.022949,0.01,,
+6,Logistic regression,0.363351,0.32,C=0.3,
+6,Random forest,0.489526,0.52,min_samples_leaf=4; max_features=3,
+6,RBF kernel SVM,0.552552,0.54,0.03; C=100,89
+6,Quantum kernel SVM,0.603129,0.56,0.1; C=100,95
+6,"Quantum kernel SVM, 1000 shots",0.373424,0.33,,
+6,"Quantum kernel SVM, no entangling gates",0.620323,0.56,0.1; C=100,94
+7,Random order,0.021721,0.0,,
+7,Logistic regression,0.445396,0.41,C=0.03,
+7,Random forest,0.507314,0.52,min_samples_leaf=4; max_features=5,
+7,RBF kernel SVM,0.614615,0.56,0.03; C=10,114
+7,Quantum kernel SVM,0.629417,0.58,0.1; C=10,130
+7,"Quantum kernel SVM, 1000 shots",0.48068,0.45,,
+7,"Quantum kernel SVM, no entangling gates",0.624526,0.58,0.1; C=10,130
+8,Random order,0.020047,0.0,,
+8,Logistic regression,0.504369,0.479592,C=0.001,
+8,Random forest,0.54451,0.530612,min_samples_leaf=8; max_features=3,
+8,RBF kernel SVM,0.653267,0.642857,0.1; C=0.1,195
+8,Quantum kernel SVM,0.626638,0.591837,0.1; C=1,167
+8,"Quantum kernel SVM, 1000 shots",0.592135,0.55102,,
+8,"Quantum kernel SVM, no entangling gates",0.622546,0.591837,0.1; C=1,168
+9,Random order,0.017364,0.010526,,
+9,Logistic regression,0.509473,0.505263,C=0.03,
+9,Random forest,0.556511,0.578947,min_samples_leaf=16; max_features=5,
+9,RBF kernel SVM,0.659375,0.6,0.01; C=100,90
+9,Quantum kernel SVM,0.656755,0.642105,0.1; C=100,90
+9,"Quantum kernel SVM, 1000 shots",0.333539,0.368421,,
+9,"Quantum kernel SVM, no entangling gates",0.663591,0.642105,0.1; C=100,93

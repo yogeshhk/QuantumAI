@@ -1,0 +1,121 @@
+team,message
+billing,I was charged twice for the same order
+billing,please send me the invoice for my last purchase
+billing,the refund has not reached my bank account
+billing,why is the amount on my bill higher than the price shown
+billing,my card was debited but the order was not placed
+billing,I need a tax invoice with the company name on it
+billing,the discount code was not applied to the total
+billing,you took the payment even though I cancelled
+billing,can I pay in monthly instalments
+billing,the refund amount is less than what I paid
+billing,I see a fee on my statement that I do not recognise
+billing,how long does a refund take to show in my bank
+billing,the shipping charge was added two times
+billing,please correct the address printed on the invoice
+billing,my subscription was renewed and charged without notice
+billing,I want my money back for the damaged parcel
+billing,the payment failed but the money left my account
+billing,is there a charge for changing the delivery date
+billing,the gift card balance was not used for this order
+billing,I paid for express delivery but was billed for it again
+billing,the total in the app does not match the receipt
+billing,send the receipt for the order I returned last week
+billing,please cancel the pending payment on my card
+billing,which currency will my card be charged in
+billing,the price dropped after I paid can you refund the difference
+billing,my bank says the charge came from you and I did not buy anything
+billing,the invoice shows three items but I bought two
+billing,I was promised cashback and it is still missing
+billing,do you charge interest on late payment
+billing,the coupon gave an error and I paid the full price
+delivery,my parcel has not arrived yet
+delivery,the tracking page has not changed for three days
+delivery,the driver left the box at the wrong house
+delivery,where is my order
+delivery,the package came open and one item is missing
+delivery,please deliver after six in the evening
+delivery,I need to change the delivery address
+delivery,the courier says nobody was at home but I was
+delivery,the box is damaged and the glass inside is broken
+delivery,can I pick up the parcel from the shop instead
+delivery,when will the second part of my order ship
+delivery,the order says delivered but I have nothing
+delivery,I received an item that belongs to someone else
+delivery,the wrong size was sent to me
+delivery,please leave the package with my neighbour
+delivery,do you ship to small towns
+delivery,the delivery is two weeks late
+delivery,the driver did not call before coming
+delivery,I will be away next week please hold the parcel
+delivery,how do I send the item back
+delivery,nobody came to collect the return
+delivery,the tracking number you sent does not work
+delivery,my order was split and only one box came
+delivery,the parcel is stuck at the city warehouse
+delivery,can the courier come on a Sunday
+delivery,the item in the box is not the one I paid for
+delivery,I missed the delivery can you send it again
+delivery,the label on the package has the wrong name
+delivery,is my order out for delivery today
+delivery,the express order took longer than the normal one
+technical,the app closes when I open the order page
+technical,the website shows an error at the payment step
+technical,the search box returns nothing
+technical,pictures do not load on my phone
+technical,the page is blank after the update
+technical,I cannot add an item to the cart
+technical,the app is very slow since yesterday
+technical,the pay button does nothing when I press it
+technical,the map does not load on the tracking page
+technical,the video on the product page does not play
+technical,the site keeps showing the old price
+technical,the filter for size is not working
+technical,the app will not install on my tablet
+technical,notifications stopped after the last update
+technical,the chat window freezes when I type
+technical,the invoice download gives a broken file
+technical,the camera scan does not read the code
+technical,I get error 500 when I open my cart
+technical,the text is too small and the menu overlaps
+technical,the app uses too much battery
+technical,dark mode makes the buttons invisible
+technical,the page says no connection but my internet works
+technical,links in your email open the wrong page
+technical,the checkout page jumps back to the start
+technical,the app asks for an update again and again
+technical,the wish list page is empty but it had ten items
+technical,sound does not stop when I close the app
+technical,the form does not accept my postal code
+technical,the printer label opens as strange text
+technical,the website does not work in my browser
+account,I forgot my password
+account,please change the email on my account
+account,the login code never reaches my phone
+account,I want to delete my account
+account,my account is locked after three attempts
+account,somebody else logged in to my account
+account,how do I change my phone number
+account,I have two accounts and want to join them
+account,please remove my saved card from the profile
+account,the reset link has expired
+account,I cannot sign in with my new number
+account,stop sending me emails
+account,my name is spelled wrong in the profile
+account,add my wife as a user on the account
+account,how do I turn on two step login
+account,I did not ask for this password reset
+account,please show me the data that you keep about me
+account,my birthday is wrong and I cannot edit it
+account,I lost the phone that gets the login code
+account,change my account from personal to business
+account,the profile still shows my old address
+account,my account was closed without a reason
+account,I want to log out from all devices
+account,which email did I use to register
+account,please verify my identity document
+account,the app says my password is wrong but it is right
+account,remove my order history from the profile
+account,I registered but got no welcome email
+account,how can I change the language of my account
+account,my points are gone after I changed my number

@@ -15,16 +15,11 @@ The author's copy is in `LaTeX/refs/`. Its licence is CC BY-NC-ND 4.0.
   permission before reproducing its tables in a sold book or a paid workshop.
 
 ## Code projects
-All of these are deferred to a later session (author, 2026-12-25). Scale: small data sets, about two qubits, local
-simulators only (Qiskit or PennyLane), each beside a classical baseline, with a README.
-- [ ] `code/small-neural-network/`: code, tests and README are written and the demo runs, but the full benchmark was
-  stopped before it finished. Remaining: run `python -m small_network benchmark` on the CPU (it had not finished after
-  about 10 minutes), paste `results/summary.md` into its README, then update its status there, in `code/README.md` and
-  in `README.md`.
-- [ ] Add the three projects to "Already built" in `docs/ideas.md` once the neural network is measured.
-- [ ] In order, after those projects work (author, 2026-12-25): (1) include them, preferably with real-life uses on
-  academic data, in the Kindle book, as FrugalAI does with its projects; (2) add them to the deck; (3) a thorough
-  upgrade and correctness check of the whole book.
+Scale: small data sets, few qubits, local simulators only (Qiskit or PennyLane), CPU only, each beside a classical
+baseline, with a README. The projects for QML, QNLP, QNN and optimization are built and measured.
+- [ ] Put them in the book (resume steps in `LaTeX/TODO.md`), then a correctness check of the whole book.
+- [ ] Build each new `environment.yml` fresh once (`fraud-screening`, `text-routing`, `small-neural-network`); this needs
+  the author's yes, because it creates environments.
 Real project code needs Opus or the author's yes.
 - [ ] Author picks the next larger project. Proposed, best first; none is started:
   1. Noise study: the kernel and the neural network again with simulated gate errors, with and without error mitigation.
@@ -32,5 +27,5 @@ Real project code needs Opus or the author's yes.
   3. Small quantum convolutional network on the 8 by 8 digits that come with scikit-learn, against a small classical one.
   4. Tensor-network compression of one language-model layer against plain low-rank compression (quantum-inspired; needs
      a model download, so the author's yes first).
-  5. Short-text classification with a small circuit on top of classical text features. Very early research.
+  5. Fraud screening again, with the settings tuned while the shot noise is on: how many shots win back the loss?
 - [ ] Publish the book's companion code here (from `LaTeX/book/code/`); the book needs its public address.

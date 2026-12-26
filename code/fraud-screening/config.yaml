@@ -1,0 +1,21 @@
+# Choices for this project. Change this file, not the code.
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]   # one set of made-up payments per seed
+
+# Payments. Training rows are chosen from past cases, so fraud is common there; the other parts have the true share.
+fraud_share: 0.02
+train_fraud: 60
+train_normal: 240
+valid_rows: 2000                        # used only to choose settings
+test_rows: 5000
+review_share: 0.02                      # the team can check this share of all payments
+
+# Tuning: every trained model gets 20 settings
+C: [0.1, 1, 10, 100]
+gamma: [0.01, 0.03, 0.1, 0.3, 1]        # RBF width
+scale: [0.05, 0.1, 0.2, 0.4, 0.8]       # factor on the data before the quantum circuit
+logistic_C: [0.001, 0.003, 0.01, 0.03, 0.1, 0.2, 0.3, 0.5, 0.7, 1, 2, 3, 5, 7, 10, 20, 30, 50, 70, 100]
+forest_leaf: [1, 2, 4, 8, 16]           # random forest: smallest leaf
+forest_columns: [1, 2, 3, 5]            # random forest: columns tried at each branch
+
+shots: 1000                             # measurements per kernel value in the finite-shot row
+payments_per_day: 100000                # only for the cost line in the summary
