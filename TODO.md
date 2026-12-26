@@ -2,28 +2,12 @@
 
 Open actions only, in order. Rules: `CLAUDE.md`. Book and deck actions: `LaTeX/TODO.md` (private).
 
-## Author: now
-- [ ] Back up `LaTeX/` to the mirror drive. It is gitignored, so this is its only second copy.
-
-## Checks
-- [ ] Author decides: a fresh build of either `environment.yml` gives the same conclusions but not the same tuned
-  figures (PyPI NumPy and SciPy against conda-forge with MKL). Keep the README note, or pin MKL builds.
-
 ## Source paper
-The author's copy is in `LaTeX/refs/`. Its licence is CC BY-NC-ND 4.0.
-- [ ] Deferred to a later time (author, 2026-12-26): carry the comparisons and any conclusion that holds up into the
-  Notes, then the deck, then the book. Get
-  permission before reproducing its tables in a sold book or a paid workshop.
+The author's copy is in `LaTeX/refs/`. Its licence is CC BY-NC-ND 4.0: get permission before reproducing its tables in a
+sold book or a paid workshop.
 
 ## Code projects
 Scale: small data sets, few qubits, local simulators only (Qiskit or PennyLane), CPU only, each beside a classical
 baseline, with a README. The projects for QML, QNLP, QNN and optimization are built and measured.
 Real project code needs Opus or the author's yes.
-- [ ] Author picks the next larger project. Proposed, best first; none is started:
-  1. Noise study: the kernel and the neural network again with simulated gate errors, with and without error mitigation.
-  2. Quantum kernels at two to ten qubits over several data sets: which settings matter, and when the kernel goes flat.
-  3. Small quantum convolutional network on the 8 by 8 digits that come with scikit-learn, against a small classical one.
-  4. Tensor-network compression of one language-model layer against plain low-rank compression (quantum-inspired; needs
-     a model download, so the author's yes first).
-  5. Fraud screening again, with the settings tuned while the shot noise is on: how many shots win back the loss?
-- [ ] Publish the book's companion code here (from `LaTeX/book/code/`); the book needs its public address.
+- Book scripts are public in `code/book/`; keep them in step with the book's copies when either changes.

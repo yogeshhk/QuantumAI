@@ -19,6 +19,7 @@ meaningful margin.
 - **Neural networks:** a [small neural network](code/small-neural-network/).
 - **Optimization:** [portfolio optimisation](code/portfolio-optimisation/) and
   [delivery routing](code/delivery-routing/).
+- **Book scripts:** short [companion code](code/book/) for a forthcoming book.
 
 What is next is in [`TODO.md`](TODO.md).
 
