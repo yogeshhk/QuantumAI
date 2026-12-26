@@ -11,15 +11,14 @@ Open actions only, in order. Rules: `CLAUDE.md`. Book and deck actions: `LaTeX/T
 
 ## Source paper
 The author's copy is in `LaTeX/refs/`. Its licence is CC BY-NC-ND 4.0.
-- [ ] Carry the comparisons and any conclusion that holds up into the Notes, then the deck, then the book. Get
+- [ ] Deferred to a later time (author, 2026-12-26): carry the comparisons and any conclusion that holds up into the
+  Notes, then the deck, then the book. Get
   permission before reproducing its tables in a sold book or a paid workshop.
 
 ## Code projects
 Scale: small data sets, few qubits, local simulators only (Qiskit or PennyLane), CPU only, each beside a classical
 baseline, with a README. The projects for QML, QNLP, QNN and optimization are built and measured.
 - [ ] Put them in the book (resume steps in `LaTeX/TODO.md`), then a correctness check of the whole book.
-- [ ] Build each new `environment.yml` fresh once (`fraud-screening`, `text-routing`, `small-neural-network`); this needs
-  the author's yes, because it creates environments.
 Real project code needs Opus or the author's yes.
 - [ ] Author picks the next larger project. Proposed, best first; none is started:
   1. Noise study: the kernel and the neural network again with simulated gate errors, with and without error mitigation.
