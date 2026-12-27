@@ -33,6 +33,7 @@ close to the ones in the book. Timings depend on your computer. Prices in `bill.
 | `fraud_kernel.py` | rare events in made-up payments |
 | `claim_checker.py` | several models on several data sets, one claim |
 | `hybrid_pytorch.py` | a circuit in a PyTorch network, its twin and its ablation |
+| `expressibility.py` | how many states a one-qubit circuit can reach |
 | `qubo_by_hand.py` | a small decision as a QUBO, all plans listed |
 | `qaoa_portfolio.py` | QAOA against guessing, brute force and annealing |
 | `simulated_annealing.py` | small and large portfolios |
