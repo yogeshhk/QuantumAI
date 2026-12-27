@@ -2,6 +2,9 @@
 
 Open actions only, in order. Rules: `CLAUDE.md`. Book and deck actions: `LaTeX/TODO.md` (private).
 
+**Parked (author, 2026-12-27).** No new work until the author has built the expertise and reopens this repo. Everything
+below waits.
+
 ## Source paper
 The author's copy is in `LaTeX/refs/`. Its licence is CC BY-NC-ND 4.0: get permission before reproducing its tables in a
 sold book or a paid workshop.
