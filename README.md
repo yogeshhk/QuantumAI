@@ -21,8 +21,6 @@ meaningful margin.
   [delivery routing](code/delivery-routing/).
 - **Book scripts:** short [companion code](code/book/) for a forthcoming book.
 
-What is next is in [`TODO.md`](TODO.md).
-
 ## Scope
 
 - **In:** AI, machine learning, deep learning, NLP and LLM projects with a quantum or quantum-inspired part, including
